@@ -1,4 +1,4 @@
-# F&O snapshot — data for session 2026-12-24 (generated 2026-12-25T13:55+05:30 IST)
+# F&O snapshot — data for session 2026-12-24 (generated 2026-12-28T14:38+05:30 IST)
 Source: NSE end-of-day bhavcopy files (public). F&O ban list raw: []
 
 ## TVSMOTOR
