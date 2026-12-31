@@ -1,6 +1,6 @@
 {
- "generated_at_ist": "2026-12-30T14:22+05:30",
- "data_session": "2026-12-29",
+ "generated_at_ist": "2026-12-31T14:21+05:30",
+ "data_session": "2026-12-30",
  "source": "NSE end-of-day bhavcopy files (public)",
  "fo_ban_list_today_raw": [],
  "stocks": {
@@ -8,39 +8,31 @@
    "in_fo_ban": false,
    "technicals": {
     "sessions_of_history": 223,
-    "sma20": 4350.35,
-    "sma50": 4341.99,
-    "sma200": 3921.23,
+    "sma20": 4349.26,
+    "sma50": 4348.57,
+    "sma200": 3924.05,
     "dma200_note": null,
-    "rsi14": 47.22,
-    "rsi14_prev": 42.94,
-    "macd": -32.23,
-    "macd_signal": -15.2,
-    "macd_hist": -17.03,
-    "macd_hist_prev": -23.14,
+    "rsi14": 50.12,
+    "rsi14_prev": 47.22,
+    "macd": -27.1,
+    "macd_signal": -17.58,
+    "macd_hist": -9.52,
+    "macd_hist_prev": -17.03,
     "supertrend": 4234.64,
     "supertrend_dir": "UP",
-    "atr14": 104.03,
-    "vol_last": 642245,
-    "vol_avg20": 815299,
-    "vol_ratio": 0.79,
+    "atr14": 103.25,
+    "vol_last": 1794590,
+    "vol_avg20": 773530,
+    "vol_ratio": 2.32,
     "pivots": {
-     "P": 4299.77,
-     "R1": 4365.53,
-     "S1": 4241.83,
-     "R2": 4423.47,
-     "S2": 4176.07,
-     "basis": "classic pivots on 2026-12-29 H/L/C"
+     "P": 4325.93,
+     "R1": 4385.57,
+     "S1": 4289.37,
+     "R2": 4422.13,
+     "S2": 4229.73,
+     "basis": "classic pivots on 2026-12-30 H/L/C"
     },
     "last3": [
-     {
-      "date": "2026-12-24",
-      "o": 4282.5,
-      "h": 4290.5,
-      "l": 4224.6,
-      "c": 4240.0,
-      "v": 235639
-     },
      {
       "date": "2026-12-28",
       "o": 4240.0,
@@ -56,17 +48,19 @@
       "l": 4234.0,
       "c": 4307.6,
       "v": 642245
+     },
+     {
+      "date": "2026-12-30",
+      "o": 4308.0,
+      "h": 4362.5,
+      "l": 4266.3,
+      "c": 4349.0,
+      "v": 1794590
      }
     ],
-    "high3": 4357.7,
+    "high3": 4362.5,
     "low3": 4211.0,
     "candles": [
-     {
-      "date": "2026-12-24",
-      "flags": [
-       "bearish engulfing"
-      ]
-     },
      {
       "date": "2026-12-28",
       "flags": [
@@ -76,137 +70,141 @@
      {
       "date": "2026-12-29",
       "flags": []
+     },
+     {
+      "date": "2026-12-30",
+      "flags": []
      }
     ],
     "crossover_20_50": null
    },
    "fno": {
-    "near_expiry": "2026-12-29",
-    "calendar_days_to_expiry": 0,
-    "fut_close": 4283.9,
-    "fut_prev_close": 4229.8,
-    "spot_underlying": 4307.33,
+    "near_expiry": "2027-01-25",
+    "calendar_days_to_expiry": 26,
+    "fut_close": 4362.5,
+    "fut_prev_close": 4307.8,
+    "spot_underlying": 4349.0,
     "lot_size": 175,
-    "oi": 811125,
-    "oi_change": -334950,
-    "oi_change_pct": -29.23,
-    "fut_volume": 3776,
-    "fut_price_change_pct": 1.28,
+    "oi": 6898850,
+    "oi_change": -192675,
+    "oi_change_pct": -2.72,
+    "fut_volume": 6595,
+    "fut_price_change_pct": 1.27,
     "buildup": "SHORT COVERING",
-    "premium_vs_spot": -23.43,
-    "premium_pct": -0.54,
-    "next_expiry": "2027-01-25",
-    "next_oi": 7091525,
-    "next_oi_change": 295225,
-    "rollover_pct": 89.74,
+    "premium_vs_spot": 13.5,
+    "premium_pct": 0.31,
+    "next_expiry": "2027-02-23",
+    "next_oi": 43050,
+    "next_oi_change": 6300,
+    "rollover_pct": 0.62,
     "options": {
-     "expiry": "2026-12-29",
-     "call_oi_total": 1244600,
-     "put_oi_total": 988050,
-     "pcr_oi": 0.79,
-     "max_pain": 4400.0,
+     "expiry": "2027-01-25",
+     "call_oi_total": 932400,
+     "put_oi_total": 620025,
+     "pcr_oi": 0.66,
+     "max_pain": 4300.0,
      "top_call_oi": [
       {
-       "strike": 4400.0,
-       "oi": 190050,
-       "oi_change": -25725,
-       "ltp": 0.05
+       "strike": 4300.0,
+       "oi": 130375,
+       "oi_change": -16450,
+       "ltp": 160.6
       },
       {
-       "strike": 4350.0,
-       "oi": 113750,
-       "oi_change": -9800,
-       "ltp": 0.05
+       "strike": 4400.0,
+       "oi": 122500,
+       "oi_change": 12775,
+       "ltp": 109.35
+      },
+      {
+       "strike": 4500.0,
+       "oi": 87325,
+       "oi_change": 12425,
+       "ltp": 71.75
       },
       {
        "strike": 4600.0,
-       "oi": 110250,
-       "oi_change": -42525,
-       "ltp": 0.1
-      },
-      {
-       "strike": 4250.0,
-       "oi": 109900,
-       "oi_change": -76650,
-       "ltp": 39.35
+       "oi": 79625,
+       "oi_change": 8750,
+       "ltp": 46.5
       },
       {
        "strike": 4450.0,
-       "oi": 99400,
-       "oi_change": 10325,
-       "ltp": 0.05
+       "oi": 72450,
+       "oi_change": 58100,
+       "ltp": 89.5
       }
      ],
      "top_put_oi": [
       {
+       "strike": 4300.0,
+       "oi": 140175,
+       "oi_change": 47600,
+       "ltp": 104.45
+      },
+      {
        "strike": 4250.0,
-       "oi": 137900,
-       "oi_change": -4900,
-       "ltp": 0.05
+       "oi": 56175,
+       "oi_change": 8925,
+       "ltp": 85.8
+      },
+      {
+       "strike": 4000.0,
+       "oi": 48475,
+       "oi_change": -6650,
+       "ltp": 26.75
       },
       {
        "strike": 4400.0,
-       "oi": 105700,
-       "oi_change": -11200,
-       "ltp": 117.45
+       "oi": 47775,
+       "oi_change": 25900,
+       "ltp": 152.2
       },
       {
-       "strike": 4500.0,
-       "oi": 82075,
-       "oi_change": -5600,
-       "ltp": 217.85
-      },
-      {
-       "strike": 4300.0,
-       "oi": 74900,
-       "oi_change": -700,
-       "ltp": 15.3
-      },
-      {
-       "strike": 4350.0,
-       "oi": 65100,
-       "oi_change": -12950,
-       "ltp": 60.6
+       "strike": 4200.0,
+       "oi": 47600,
+       "oi_change": 11025,
+       "ltp": 67.8
       }
      ],
      "top_call_oi_added": [
       {
        "strike": 4450.0,
-       "oi": 99400,
-       "oi_change": 10325,
-       "ltp": 0.05
+       "oi": 72450,
+       "oi_change": 58100,
+       "ltp": 89.5
       },
       {
-       "strike": 4100.0,
-       "oi": 7700,
-       "oi_change": 1225,
-       "ltp": 178.1
+       "strike": 4350.0,
+       "oi": 59150,
+       "oi_change": 22400,
+       "ltp": 134.0
       },
       {
-       "strike": 4150.0,
-       "oi": 2800,
-       "oi_change": 0,
-       "ltp": 134.4
+       "strike": 4400.0,
+       "oi": 122500,
+       "oi_change": 12775,
+       "ltp": 109.35
       }
      ],
      "top_put_oi_added": [
       {
-       "strike": 3950.0,
-       "oi": 8400,
-       "oi_change": 175,
-       "ltp": 0.05
+       "strike": 4300.0,
+       "oi": 140175,
+       "oi_change": 47600,
+       "ltp": 104.45
       },
       {
-       "strike": 5200.0,
-       "oi": 175,
-       "oi_change": 0,
-       "ltp": 932.5
+       "strike": 4350.0,
+       "oi": 43925,
+       "oi_change": 28700,
+       "ltp": 126.95
       },
       {
-       "strike": 5000.0,
-       "oi": 1050,
-       "oi_change": 0,
-       "ltp": 721.0
+       "strike": 4400.0,
+       "oi": 47775,
+       "oi_change": 25900,
+       "ltp": 152.2
       }
      ]
     }
@@ -216,39 +214,31 @@
    "in_fo_ban": false,
    "technicals": {
     "sessions_of_history": 223,
-    "sma20": 892.57,
-    "sma50": 913.1,
-    "sma200": 982.75,
+    "sma20": 887.44,
+    "sma50": 910.59,
+    "sma200": 981.81,
     "dma200_note": null,
-    "rsi14": 33.66,
-    "rsi14_prev": 35.83,
-    "macd": -19.48,
-    "macd_signal": -16.26,
-    "macd_hist": -3.22,
-    "macd_hist_prev": -2.88,
-    "supertrend": 923.01,
+    "rsi14": 27.14,
+    "rsi14_prev": 33.66,
+    "macd": -22.91,
+    "macd_signal": -17.59,
+    "macd_hist": -5.32,
+    "macd_hist_prev": -3.22,
+    "supertrend": 911.15,
     "supertrend_dir": "DOWN",
-    "atr14": 22.35,
-    "vol_last": 4192049,
-    "vol_avg20": 9282438,
-    "vol_ratio": 0.45,
+    "atr14": 24.22,
+    "vol_last": 10262354,
+    "vol_avg20": 8867787,
+    "vol_ratio": 1.16,
     "pivots": {
-     "P": 854.83,
-     "R1": 862.77,
-     "S1": 844.67,
-     "R2": 872.93,
-     "S2": 836.73,
-     "basis": "classic pivots on 2026-12-29 H/L/C"
+     "P": 831.67,
+     "R1": 845.33,
+     "S1": 804.33,
+     "R2": 872.67,
+     "S2": 790.67,
+     "basis": "classic pivots on 2026-12-30 H/L/C"
     },
     "last3": [
-     {
-      "date": "2026-12-24",
-      "o": 877.0,
-      "h": 877.0,
-      "l": 868.05,
-      "c": 872.3,
-      "v": 2996610
-     },
      {
       "date": "2026-12-28",
       "o": 873.0,
@@ -264,17 +254,19 @@
       "l": 846.9,
       "c": 852.6,
       "v": 4192049
+     },
+     {
+      "date": "2026-12-30",
+      "o": 855.0,
+      "h": 859.0,
+      "l": 818.0,
+      "c": 818.0,
+      "v": 10262354
      }
     ],
-    "high3": 877.0,
-    "low3": 846.9,
+    "high3": 876.1,
+    "low3": 818.0,
     "candles": [
-     {
-      "date": "2026-12-24",
-      "flags": [
-       "gap up"
-      ]
-     },
      {
       "date": "2026-12-28",
       "flags": []
@@ -282,137 +274,141 @@
      {
       "date": "2026-12-29",
       "flags": []
+     },
+     {
+      "date": "2026-12-30",
+      "flags": []
      }
     ],
     "crossover_20_50": null
    },
    "fno": {
-    "near_expiry": "2026-12-29",
-    "calendar_days_to_expiry": 0,
-    "fut_close": 848.85,
-    "fut_prev_close": 861.0,
-    "spot_underlying": 852.53,
+    "near_expiry": "2027-01-25",
+    "calendar_days_to_expiry": 26,
+    "fut_close": 831.75,
+    "fut_prev_close": 855.25,
+    "spot_underlying": 818.01,
     "lot_size": 825,
-    "oi": 3587100,
-    "oi_change": -4657950,
-    "oi_change_pct": -56.49,
-    "fut_volume": 8642,
-    "fut_price_change_pct": -1.41,
-    "buildup": "LONG UNWINDING",
-    "premium_vs_spot": -3.68,
-    "premium_pct": -0.43,
-    "next_expiry": "2027-01-25",
-    "next_oi": 42129450,
-    "next_oi_change": 5731275,
-    "rollover_pct": 92.15,
+    "oi": 44088000,
+    "oi_change": 1958550,
+    "oi_change_pct": 4.65,
+    "fut_volume": 10670,
+    "fut_price_change_pct": -2.75,
+    "buildup": "SHORT BUILDUP",
+    "premium_vs_spot": 13.74,
+    "premium_pct": 1.68,
+    "next_expiry": "2027-02-23",
+    "next_oi": 1108800,
+    "next_oi_change": 180675,
+    "rollover_pct": 2.45,
     "options": {
-     "expiry": "2026-12-29",
-     "call_oi_total": 15172575,
-     "put_oi_total": 7252575,
-     "pcr_oi": 0.48,
-     "max_pain": 900.0,
+     "expiry": "2027-01-25",
+     "call_oi_total": 12122550,
+     "put_oi_total": 7986825,
+     "pcr_oi": 0.66,
+     "max_pain": 860.0,
      "top_call_oi": [
       {
+       "strike": 860.0,
+       "oi": 2321550,
+       "oi_change": 1013100,
+       "ltp": 19.7
+      },
+      {
        "strike": 1000.0,
-       "oi": 2059200,
-       "oi_change": -452925,
-       "ltp": 0.05
+       "oi": 2236575,
+       "oi_change": 272250,
+       "ltp": 1.65
       },
       {
        "strike": 900.0,
-       "oi": 1977525,
-       "oi_change": -160050,
-       "ltp": 0.05
-      },
-      {
-       "strike": 920.0,
-       "oi": 1434675,
-       "oi_change": -42075,
-       "ltp": 0.05
+       "oi": 1989900,
+       "oi_change": 193875,
+       "ltp": 8.85
       },
       {
        "strike": 880.0,
-       "oi": 1428900,
-       "oi_change": -466125,
-       "ltp": 0.05
+       "oi": 1224300,
+       "oi_change": 89100,
+       "ltp": 12.95
       },
       {
        "strike": 940.0,
-       "oi": 1328250,
-       "oi_change": -328350,
-       "ltp": 0.05
+       "oi": 754875,
+       "oi_change": 56100,
+       "ltp": 4.25
       }
      ],
      "top_put_oi": [
       {
+       "strike": 860.0,
+       "oi": 1324950,
+       "oi_change": 105600,
+       "ltp": 46.3
+      },
+      {
        "strike": 900.0,
-       "oi": 949575,
-       "oi_change": -445500,
-       "ltp": 51.7
+       "oi": 938850,
+       "oi_change": -25575,
+       "ltp": 76.8
+      },
+      {
+       "strike": 800.0,
+       "oi": 809325,
+       "oi_change": 181500,
+       "ltp": 16.25
       },
       {
        "strike": 880.0,
-       "oi": 909150,
-       "oi_change": -198000,
-       "ltp": 31.65
+       "oi": 787050,
+       "oi_change": 47850,
+       "ltp": 62.65
       },
       {
-       "strike": 940.0,
-       "oi": 779625,
-       "oi_change": -38775,
-       "ltp": 91.65
-      },
-      {
-       "strike": 920.0,
-       "oi": 746625,
-       "oi_change": -77550,
-       "ltp": 71.3
-      },
-      {
-       "strike": 980.0,
-       "oi": 650100,
-       "oi_change": -134475,
-       "ltp": 131.8
+       "strike": 840.0,
+       "oi": 724350,
+       "oi_change": 110550,
+       "ltp": 34.1
       }
      ],
      "top_call_oi_added": [
       {
-       "strike": 760.0,
-       "oi": 4950,
-       "oi_change": 0,
-       "ltp": 125.6
+       "strike": 860.0,
+       "oi": 2321550,
+       "oi_change": 1013100,
+       "ltp": 19.7
       },
       {
-       "strike": 740.0,
-       "oi": 8250,
-       "oi_change": 0,
-       "ltp": 132.35
+       "strike": 840.0,
+       "oi": 657525,
+       "oi_change": 501600,
+       "ltp": 26.2
       },
       {
-       "strike": 780.0,
-       "oi": 4950,
-       "oi_change": 0,
-       "ltp": 106.8
+       "strike": 1000.0,
+       "oi": 2236575,
+       "oi_change": 272250,
+       "ltp": 1.65
       }
      ],
      "top_put_oi_added": [
       {
-       "strike": 820.0,
-       "oi": 300300,
-       "oi_change": 75900,
-       "ltp": 0.1
+       "strike": 800.0,
+       "oi": 809325,
+       "oi_change": 181500,
+       "ltp": 16.25
       },
       {
-       "strike": 1080.0,
-       "oi": 17325,
-       "oi_change": 0,
-       "ltp": 223.0
+       "strike": 760.0,
+       "oi": 562650,
+       "oi_change": 155100,
+       "ltp": 6.75
       },
       {
-       "strike": 1160.0,
-       "oi": 2475,
-       "oi_change": 0,
-       "ltp": 314.75
+       "strike": 740.0,
+       "oi": 150150,
+       "oi_change": 150150,
+       "ltp": 4.25
       }
      ]
     }
@@ -422,39 +418,31 @@
    "in_fo_ban": false,
    "technicals": {
     "sessions_of_history": 223,
-    "sma20": 2442.36,
-    "sma50": 2564.34,
-    "sma200": 2686.57,
+    "sma20": 2424.29,
+    "sma50": 2555.47,
+    "sma200": 2687.66,
     "dma200_note": null,
-    "rsi14": 20.68,
-    "rsi14_prev": 21.12,
-    "macd": -102.84,
-    "macd_signal": -86.36,
-    "macd_hist": -16.48,
-    "macd_hist_prev": -19.58,
-    "supertrend": 2451.04,
+    "rsi14": 20.8,
+    "rsi14_prev": 20.68,
+    "macd": -102.44,
+    "macd_signal": -89.58,
+    "macd_hist": -12.86,
+    "macd_hist_prev": -16.48,
+    "supertrend": 2438.75,
     "supertrend_dir": "DOWN",
-    "atr14": 64.86,
-    "vol_last": 1010511,
-    "vol_avg20": 5694819,
-    "vol_ratio": 0.18,
+    "atr14": 65.57,
+    "vol_last": 1365929,
+    "vol_avg20": 5537419,
+    "vol_ratio": 0.25,
     "pivots": {
-     "P": 2256.3,
-     "R1": 2274.7,
-     "S1": 2237.6,
-     "R2": 2293.4,
-     "S2": 2219.2,
-     "basis": "classic pivots on 2026-12-29 H/L/C"
+     "P": 2246.87,
+     "R1": 2287.63,
+     "S1": 2215.73,
+     "R2": 2318.77,
+     "S2": 2174.97,
+     "basis": "classic pivots on 2026-12-30 H/L/C"
     },
     "last3": [
-     {
-      "date": "2026-12-24",
-      "o": 2264.0,
-      "h": 2322.5,
-      "l": 2249.0,
-      "c": 2286.8,
-      "v": 2805688
-     },
      {
       "date": "2026-12-28",
       "o": 2290.7,
@@ -470,15 +458,19 @@
       "l": 2237.9,
       "c": 2256.0,
       "v": 1010511
+     },
+     {
+      "date": "2026-12-30",
+      "o": 2261.5,
+      "h": 2278.0,
+      "l": 2206.1,
+      "c": 2256.5,
+      "v": 1365929
      }
     ],
-    "high3": 2322.5,
-    "low3": 2237.9,
+    "high3": 2290.7,
+    "low3": 2206.1,
     "candles": [
-     {
-      "date": "2026-12-24",
-      "flags": []
-     },
      {
       "date": "2026-12-28",
       "flags": [
@@ -488,137 +480,144 @@
      {
       "date": "2026-12-29",
       "flags": []
+     },
+     {
+      "date": "2026-12-30",
+      "flags": [
+       "doji",
+       "hammer-like"
+      ]
      }
     ],
     "crossover_20_50": null
    },
    "fno": {
-    "near_expiry": "2026-12-29",
-    "calendar_days_to_expiry": 0,
-    "fut_close": 2238.6,
-    "fut_prev_close": 2260.5,
-    "spot_underlying": 2255.75,
+    "near_expiry": "2027-01-25",
+    "calendar_days_to_expiry": 26,
+    "fut_close": 2229.8,
+    "fut_prev_close": 2255.5,
+    "spot_underlying": 2256.42,
     "lot_size": 309,
-    "oi": 1445193,
-    "oi_change": -3668139,
-    "oi_change_pct": -71.74,
-    "fut_volume": 17600,
-    "fut_price_change_pct": -0.97,
+    "oi": 30147894,
+    "oi_change": -143685,
+    "oi_change_pct": -0.47,
+    "fut_volume": 6014,
+    "fut_price_change_pct": -1.14,
     "buildup": "LONG UNWINDING",
-    "premium_vs_spot": -17.15,
-    "premium_pct": -0.76,
-    "next_expiry": "2027-01-25",
-    "next_oi": 30291579,
-    "next_oi_change": 4228665,
-    "rollover_pct": 95.45,
+    "premium_vs_spot": -26.62,
+    "premium_pct": -1.18,
+    "next_expiry": "2027-02-23",
+    "next_oi": 392121,
+    "next_oi_change": 7725,
+    "rollover_pct": 1.28,
     "options": {
-     "expiry": "2026-12-29",
-     "call_oi_total": 6080502,
-     "put_oi_total": 3924918,
-     "pcr_oi": 0.65,
-     "max_pain": 2500.0,
+     "expiry": "2027-01-25",
+     "call_oi_total": 8897037,
+     "put_oi_total": 6649989,
+     "pcr_oi": 0.75,
+     "max_pain": 2300.0,
      "top_call_oi": [
       {
-       "strike": 2700.0,
-       "oi": 742218,
-       "oi_change": -200541,
-       "ltp": 0.05
+       "strike": 2300.0,
+       "oi": 2081115,
+       "oi_change": 214755,
+       "ltp": 41.35
       },
       {
        "strike": 2500.0,
-       "oi": 622326,
-       "oi_change": -264813,
-       "ltp": 0.05
-      },
-      {
-       "strike": 2600.0,
-       "oi": 592662,
-       "oi_change": -217845,
-       "ltp": 0.05
-      },
-      {
-       "strike": 2300.0,
-       "oi": 554964,
-       "oi_change": -495327,
-       "ltp": 0.05
+       "oi": 1251450,
+       "oi_change": 57474,
+       "ltp": 9.65
       },
       {
        "strike": 2400.0,
-       "oi": 513867,
-       "oi_change": -448668,
-       "ltp": 0.05
+       "oi": 1191195,
+       "oi_change": 143994,
+       "ltp": 19.5
+      },
+      {
+       "strike": 2250.0,
+       "oi": 973968,
+       "oi_change": 199923,
+       "ltp": 58.45
+      },
+      {
+       "strike": 2200.0,
+       "oi": 586482,
+       "oi_change": 252144,
+       "ltp": 84.2
       }
      ],
      "top_put_oi": [
       {
-       "strike": 2700.0,
-       "oi": 512940,
-       "oi_change": -79413,
-       "ltp": 453.65
+       "strike": 2300.0,
+       "oi": 1250523,
+       "oi_change": 29046,
+       "ltp": 114.45
       },
       {
-       "strike": 2600.0,
-       "oi": 381615,
-       "oi_change": -63036,
-       "ltp": 366.2
+       "strike": 2100.0,
+       "oi": 702666,
+       "oi_change": 10506,
+       "ltp": 27.6
       },
       {
-       "strike": 2400.0,
-       "oi": 334338,
-       "oi_change": -89919,
-       "ltp": 163.15
-      },
-      {
-       "strike": 2750.0,
-       "oi": 292623,
-       "oi_change": -11433,
-       "ltp": 518.0
+       "strike": 2250.0,
+       "oi": 681036,
+       "oi_change": 6798,
+       "ltp": 82.35
       },
       {
        "strike": 2200.0,
-       "oi": 273156,
-       "oi_change": -134106,
-       "ltp": 0.05
+       "oi": 639012,
+       "oi_change": 65817,
+       "ltp": 57.4
+      },
+      {
+       "strike": 2400.0,
+       "oi": 579375,
+       "oi_change": -3090,
+       "ltp": 191.15
       }
      ],
      "top_call_oi_added": [
       {
-       "strike": 3000.0,
-       "oi": 505833,
-       "oi_change": 107223,
-       "ltp": 0.05
+       "strike": 2200.0,
+       "oi": 586482,
+       "oi_change": 252144,
+       "ltp": 84.2
       },
       {
-       "strike": 2900.0,
-       "oi": 192198,
-       "oi_change": 3708,
-       "ltp": 0.05
+       "strike": 2300.0,
+       "oi": 2081115,
+       "oi_change": 214755,
+       "ltp": 41.35
       },
       {
-       "strike": 2100.0,
-       "oi": 2163,
-       "oi_change": 927,
-       "ltp": 137.0
+       "strike": 2250.0,
+       "oi": 973968,
+       "oi_change": 199923,
+       "ltp": 58.45
       }
      ],
      "top_put_oi_added": [
       {
-       "strike": 2050.0,
-       "oi": 13596,
-       "oi_change": 0,
-       "ltp": 0.05
+       "strike": 2200.0,
+       "oi": 639012,
+       "oi_change": 65817,
+       "ltp": 57.4
       },
       {
-       "strike": 1950.0,
-       "oi": 2163,
-       "oi_change": 0,
-       "ltp": 1.7
+       "strike": 2220.0,
+       "oi": 33063,
+       "oi_change": 33063,
+       "ltp": 68.7
       },
       {
-       "strike": 3050.0,
-       "oi": 21321,
-       "oi_change": 0,
-       "ltp": 808.4
+       "strike": 2280.0,
+       "oi": 31209,
+       "oi_change": 31209,
+       "ltp": 102.7
       }
      ]
     }
@@ -628,39 +627,31 @@
    "in_fo_ban": false,
    "technicals": {
     "sessions_of_history": 223,
-    "sma20": 1143.51,
-    "sma50": 1265.36,
-    "sma200": 1286.19,
+    "sma20": 1134.57,
+    "sma50": 1259.94,
+    "sma200": 1287.08,
     "dma200_note": null,
-    "rsi14": 25.88,
-    "rsi14_prev": 25.57,
-    "macd": -64.28,
-    "macd_signal": -59.71,
-    "macd_hist": -4.57,
-    "macd_hist_prev": -6.8,
+    "rsi14": 22.81,
+    "rsi14_prev": 25.88,
+    "macd": -65.09,
+    "macd_signal": -60.78,
+    "macd_hist": -4.3,
+    "macd_hist_prev": -4.57,
     "supertrend": 1170.16,
     "supertrend_dir": "DOWN",
-    "atr14": 36.94,
-    "vol_last": 2125520,
-    "vol_avg20": 4206143,
-    "vol_ratio": 0.51,
+    "atr14": 37.76,
+    "vol_last": 2177403,
+    "vol_avg20": 2832132,
+    "vol_ratio": 0.77,
     "pivots": {
-     "P": 1061.57,
-     "R1": 1071.13,
-     "S1": 1056.43,
-     "R2": 1076.27,
-     "S2": 1046.87,
-     "basis": "classic pivots on 2026-12-29 H/L/C"
+     "P": 1050.93,
+     "R1": 1066.07,
+     "S1": 1020.87,
+     "R2": 1096.13,
+     "S2": 1005.73,
+     "basis": "classic pivots on 2026-12-30 H/L/C"
     },
     "last3": [
-     {
-      "date": "2026-12-24",
-      "o": 1065.4,
-      "h": 1099.0,
-      "l": 1040.9,
-      "c": 1072.2,
-      "v": 4832537
-     },
      {
       "date": "2026-12-28",
       "o": 1074.6,
@@ -676,15 +667,19 @@
       "l": 1052.0,
       "c": 1066.0,
       "v": 2125520
+     },
+     {
+      "date": "2026-12-30",
+      "o": 1062.0,
+      "h": 1081.0,
+      "l": 1035.8,
+      "c": 1036.0,
+      "v": 2177403
      }
     ],
-    "high3": 1099.0,
-    "low3": 1036.4,
+    "high3": 1081.0,
+    "low3": 1035.8,
     "candles": [
-     {
-      "date": "2026-12-24",
-      "flags": []
-     },
      {
       "date": "2026-12-28",
       "flags": [
@@ -697,137 +692,141 @@
       "flags": [
        "inside bar"
       ]
+     },
+     {
+      "date": "2026-12-30",
+      "flags": []
      }
     ],
     "crossover_20_50": null
    },
    "fno": {
-    "near_expiry": "2026-12-29",
-    "calendar_days_to_expiry": 0,
-    "fut_close": 1060.2,
-    "fut_prev_close": 1062.0,
-    "spot_underlying": 1065.74,
+    "near_expiry": "2027-01-25",
+    "calendar_days_to_expiry": 26,
+    "fut_close": 1049.2,
+    "fut_prev_close": 1067.1,
+    "spot_underlying": 1036.0,
     "lot_size": 600,
-    "oi": 1870200,
-    "oi_change": -3142200,
-    "oi_change_pct": -62.69,
-    "fut_volume": 8860,
-    "fut_price_change_pct": -0.17,
+    "oi": 25857000,
+    "oi_change": -19200,
+    "oi_change_pct": -0.07,
+    "fut_volume": 4162,
+    "fut_price_change_pct": -1.68,
     "buildup": "LONG UNWINDING",
-    "premium_vs_spot": -5.54,
-    "premium_pct": -0.52,
-    "next_expiry": "2027-01-25",
-    "next_oi": 25876200,
-    "next_oi_change": 3355200,
-    "rollover_pct": 93.26,
+    "premium_vs_spot": 13.2,
+    "premium_pct": 1.27,
+    "next_expiry": "2027-02-23",
+    "next_oi": 398400,
+    "next_oi_change": 22200,
+    "rollover_pct": 1.52,
     "options": {
-     "expiry": "2026-12-29",
-     "call_oi_total": 6775800,
-     "put_oi_total": 4762800,
-     "pcr_oi": 0.7,
-     "max_pain": 1220.0,
+     "expiry": "2027-01-25",
+     "call_oi_total": 4164000,
+     "put_oi_total": 4039200,
+     "pcr_oi": 0.97,
+     "max_pain": 1100.0,
      "top_call_oi": [
       {
-       "strike": 1300.0,
-       "oi": 732600,
-       "oi_change": -162600,
-       "ltp": 0.05
-      },
-      {
-       "strike": 1400.0,
-       "oi": 612600,
-       "oi_change": -161400,
-       "ltp": 0.05
-      },
-      {
-       "strike": 1220.0,
-       "oi": 505800,
-       "oi_change": -39000,
-       "ltp": 0.05
-      },
-      {
-       "strike": 1420.0,
-       "oi": 456600,
-       "oi_change": -63000,
-       "ltp": 0.05
+       "strike": 1100.0,
+       "oi": 678000,
+       "oi_change": 34800,
+       "ltp": 25.6
       },
       {
        "strike": 1200.0,
-       "oi": 412800,
-       "oi_change": -456000,
-       "ltp": 0.25
+       "oi": 567600,
+       "oi_change": -8400,
+       "ltp": 8.3
+      },
+      {
+       "strike": 1300.0,
+       "oi": 489600,
+       "oi_change": 12000,
+       "ltp": 2.9
+      },
+      {
+       "strike": 1080.0,
+       "oi": 427800,
+       "oi_change": 12000,
+       "ltp": 32.35
+      },
+      {
+       "strike": 1060.0,
+       "oi": 370200,
+       "oi_change": 106200,
+       "ltp": 40.65
       }
      ],
      "top_put_oi": [
       {
-       "strike": 1400.0,
-       "oi": 342000,
-       "oi_change": -40200,
-       "ltp": 342.3
-      },
-      {
-       "strike": 1240.0,
-       "oi": 307800,
-       "oi_change": -8400,
-       "ltp": 182.5
-      },
-      {
        "strike": 1000.0,
-       "oi": 297000,
-       "oi_change": -70800,
-       "ltp": 0.05
+       "oi": 669600,
+       "oi_change": -377400,
+       "ltp": 24.15
       },
       {
-       "strike": 1200.0,
-       "oi": 264000,
-       "oi_change": -242400,
-       "ltp": 141.0
+       "strike": 1400.0,
+       "oi": 526200,
+       "oi_change": 0,
+       "ltp": 325.7
       },
       {
-       "strike": 1300.0,
-       "oi": 242400,
-       "oi_change": -80400,
-       "ltp": 240.5
+       "strike": 1080.0,
+       "oi": 481200,
+       "oi_change": -14400,
+       "ltp": 63.4
+      },
+      {
+       "strike": 1100.0,
+       "oi": 333600,
+       "oi_change": -600,
+       "ltp": 74.2
+      },
+      {
+       "strike": 1040.0,
+       "oi": 283200,
+       "oi_change": 11400,
+       "ltp": 40.2
       }
      ],
      "top_call_oi_added": [
       {
-       "strike": 1520.0,
-       "oi": 111600,
-       "oi_change": 24000,
-       "ltp": 0.1
+       "strike": 1060.0,
+       "oi": 370200,
+       "oi_change": 106200,
+       "ltp": 40.65
       },
       {
-       "strike": 980.0,
-       "oi": 0,
-       "oi_change": 0,
-       "ltp": 375.7
+       "strike": 1040.0,
+       "oi": 198000,
+       "oi_change": 60600,
+       "ltp": 49.6
       },
       {
-       "strike": 920.0,
-       "oi": 0,
-       "oi_change": 0,
-       "ltp": 368.1
+       "strike": 1160.0,
+       "oi": 214200,
+       "oi_change": 42000,
+       "ltp": 12.45
       }
      ],
      "top_put_oi_added": [
       {
-       "strike": 940.0,
-       "oi": 18600,
-       "oi_change": 0,
-       "ltp": 0.1
-      },
-      {
-       "strike": 1560.0,
-       "oi": 2400,
-       "oi_change": 0,
-       "ltp": 500.0
-      },
-      {
        "strike": 840.0,
-       "oi": 0,
-       "oi_change": 0,
-       "ltp": 5.45
+       "oi": 53400,
+       "oi_change": 26400,
+       "ltp": 2.8
+      },
+      {
+       "strike": 1020.0,
+       "oi": 138000,
+       "oi_change": 17400,
+       "ltp": 31.55
+      },
+      {
+       "strike": 980.0,
+       "oi": 80400,
+       "oi_change": 11400,
+       "ltp": 18.6
       }
      ]
     }
@@ -837,39 +836,31 @@
    "in_fo_ban": false,
    "technicals": {
     "sessions_of_history": 223,
-    "sma20": 191.49,
-    "sma50": 196.18,
-    "sma200": 202.51,
+    "sma20": 190.51,
+    "sma50": 195.87,
+    "sma200": 202.72,
     "dma200_note": null,
-    "rsi14": 39.13,
-    "rsi14_prev": 40.81,
-    "macd": -3.08,
-    "macd_signal": -2.93,
-    "macd_hist": -0.16,
-    "macd_hist_prev": -0.14,
-    "supertrend": 201.55,
+    "rsi14": 32.54,
+    "rsi14_prev": 39.13,
+    "macd": -3.55,
+    "macd_signal": -3.05,
+    "macd_hist": -0.5,
+    "macd_hist_prev": -0.16,
+    "supertrend": 200.22,
     "supertrend_dir": "DOWN",
-    "atr14": 4.8,
-    "vol_last": 16219062,
-    "vol_avg20": 86879155,
-    "vol_ratio": 0.19,
+    "atr14": 5.09,
+    "vol_last": 38304606,
+    "vol_avg20": 86454183,
+    "vol_ratio": 0.44,
     "pivots": {
-     "P": 187.07,
-     "R1": 188.63,
-     "S1": 185.33,
-     "R2": 190.37,
-     "S2": 183.77,
-     "basis": "classic pivots on 2026-12-29 H/L/C"
+     "P": 183.67,
+     "R1": 186.23,
+     "S1": 178.53,
+     "R2": 191.37,
+     "S2": 175.97,
+     "basis": "classic pivots on 2026-12-30 H/L/C"
     },
     "last3": [
-     {
-      "date": "2026-12-24",
-      "o": 190.0,
-      "h": 195.5,
-      "l": 188.59,
-      "c": 191.0,
-      "v": 40417575
-     },
      {
       "date": "2026-12-28",
       "o": 190.6,
@@ -885,17 +876,19 @@
       "l": 185.5,
       "c": 186.9,
       "v": 16219062
+     },
+     {
+      "date": "2026-12-30",
+      "o": 186.89,
+      "h": 188.8,
+      "l": 181.1,
+      "c": 181.1,
+      "v": 38304606
      }
     ],
-    "high3": 195.5,
-    "low3": 185.5,
+    "high3": 191.31,
+    "low3": 181.1,
     "candles": [
-     {
-      "date": "2026-12-24",
-      "flags": [
-       "shooting-star-like"
-      ]
-     },
      {
       "date": "2026-12-28",
       "flags": []
@@ -906,137 +899,141 @@
        "doji",
        "gap down"
       ]
+     },
+     {
+      "date": "2026-12-30",
+      "flags": []
      }
     ],
     "crossover_20_50": null
    },
    "fno": {
-    "near_expiry": "2026-12-29",
-    "calendar_days_to_expiry": 0,
-    "fut_close": 186.21,
-    "fut_prev_close": 188.2,
-    "spot_underlying": 186.86,
+    "near_expiry": "2027-01-25",
+    "calendar_days_to_expiry": 26,
+    "fut_close": 184.46,
+    "fut_prev_close": 187.74,
+    "spot_underlying": 181.11,
     "lot_size": 3550,
-    "oi": 48975800,
-    "oi_change": -15328900,
-    "oi_change_pct": -23.84,
-    "fut_volume": 16446,
-    "fut_price_change_pct": -1.06,
+    "oi": 345067100,
+    "oi_change": -1263800,
+    "oi_change_pct": -0.36,
+    "fut_volume": 9801,
+    "fut_price_change_pct": -1.75,
     "buildup": "LONG UNWINDING",
-    "premium_vs_spot": -0.65,
-    "premium_pct": -0.35,
-    "next_expiry": "2027-01-25",
-    "next_oi": 346330900,
-    "next_oi_change": 45873100,
-    "rollover_pct": 87.61,
+    "premium_vs_spot": 3.35,
+    "premium_pct": 1.85,
+    "next_expiry": "2027-02-23",
+    "next_oi": 4220950,
+    "next_oi_change": 294650,
+    "rollover_pct": 1.21,
     "options": {
-     "expiry": "2026-12-29",
-     "call_oi_total": 160403200,
-     "put_oi_total": 44825850,
-     "pcr_oi": 0.28,
-     "max_pain": 192.5,
+     "expiry": "2027-01-25",
+     "call_oi_total": 53264200,
+     "put_oi_total": 43363250,
+     "pcr_oi": 0.81,
+     "max_pain": 190.0,
      "top_call_oi": [
       {
-       "strike": 195.0,
-       "oi": 51609900,
-       "oi_change": -1604600,
-       "ltp": 0.01
-      },
-      {
-       "strike": 205.0,
-       "oi": 37754250,
-       "oi_change": -457950,
-       "ltp": 0.01
-      },
-      {
-       "strike": 202.5,
-       "oi": 16976100,
-       "oi_change": -35500,
-       "ltp": 0.01
+       "strike": 190.0,
+       "oi": 11864100,
+       "oi_change": 1487450,
+       "ltp": 4.33
       },
       {
        "strike": 200.0,
-       "oi": 11931550,
-       "oi_change": -8615850,
-       "ltp": 0.01
+       "oi": 6184100,
+       "oi_change": 784550,
+       "ltp": 1.78
+      },
+      {
+       "strike": 220.0,
+       "oi": 4402000,
+       "oi_change": -237850,
+       "ltp": 0.34
+      },
+      {
+       "strike": 202.5,
+       "oi": 4331000,
+       "oi_change": -85200,
+       "ltp": 1.41
       },
       {
        "strike": 210.0,
-       "oi": 7636050,
-       "oi_change": -3226950,
-       "ltp": 0.01
+       "oi": 4327450,
+       "oi_change": 21300,
+       "ltp": 0.73
       }
      ],
      "top_put_oi": [
       {
        "strike": 180.0,
-       "oi": 7160350,
-       "oi_change": -1054350,
-       "ltp": 0.01
-      },
-      {
-       "strike": 185.0,
-       "oi": 4426850,
-       "oi_change": -1260250,
-       "ltp": 0.01
-      },
-      {
-       "strike": 195.0,
-       "oi": 4100250,
-       "oi_change": -1075650,
-       "ltp": 9.47
+       "oi": 10071350,
+       "oi_change": 898150,
+       "ltp": 4.69
       },
       {
        "strike": 190.0,
-       "oi": 3280200,
-       "oi_change": -2431750,
-       "ltp": 3.97
+       "oi": 7316550,
+       "oi_change": 49700,
+       "ltp": 9.94
       },
       {
-       "strike": 192.5,
-       "oi": 2779650,
-       "oi_change": -667400,
-       "ltp": 7.12
+       "strike": 170.0,
+       "oi": 3834000,
+       "oi_change": -120700,
+       "ltp": 1.85
+      },
+      {
+       "strike": 185.0,
+       "oi": 3297950,
+       "oi_change": 170400,
+       "ltp": 7.03
+      },
+      {
+       "strike": 200.0,
+       "oi": 2861300,
+       "oi_change": -42600,
+       "ltp": 17.25
       }
      ],
      "top_call_oi_added": [
       {
-       "strike": 155.0,
-       "oi": 0,
-       "oi_change": 0,
-       "ltp": 46.66
+       "strike": 190.0,
+       "oi": 11864100,
+       "oi_change": 1487450,
+       "ltp": 4.33
       },
       {
-       "strike": 160.0,
-       "oi": 10650,
-       "oi_change": 0,
-       "ltp": 32.68
+       "strike": 185.0,
+       "oi": 2605700,
+       "oi_change": 1146650,
+       "ltp": 6.62
       },
       {
-       "strike": 162.5,
-       "oi": 14200,
-       "oi_change": 0,
-       "ltp": 27.1
+       "strike": 192.5,
+       "oi": 1640100,
+       "oi_change": 923000,
+       "ltp": 3.55
       }
      ],
      "top_put_oi_added": [
       {
-       "strike": 217.5,
-       "oi": 56800,
-       "oi_change": 0,
-       "ltp": 32.16
+       "strike": 180.0,
+       "oi": 10071350,
+       "oi_change": 898150,
+       "ltp": 4.69
       },
       {
-       "strike": 162.5,
-       "oi": 49700,
-       "oi_change": 0,
-       "ltp": 0.01
+       "strike": 175.0,
+       "oi": 2673150,
+       "oi_change": 880400,
+       "ltp": 2.97
       },
       {
-       "strike": 235.0,
-       "oi": 24850,
-       "oi_change": 0,
-       "ltp": 46.7
+       "strike": 182.5,
+       "oi": 866200,
+       "oi_change": 252050,
+       "ltp": 5.81
       }
      ]
     }
@@ -1046,39 +1043,31 @@
    "in_fo_ban": false,
    "technicals": {
     "sessions_of_history": 223,
-    "sma20": 489.73,
-    "sma50": 493.75,
-    "sma200": 526.19,
+    "sma20": 488.36,
+    "sma50": 493.73,
+    "sma200": 526.14,
     "dma200_note": null,
-    "rsi14": 44.16,
-    "rsi14_prev": 43.25,
-    "macd": -4.32,
-    "macd_signal": -3.39,
-    "macd_hist": -0.92,
-    "macd_hist_prev": -1.13,
+    "rsi14": 41.51,
+    "rsi14_prev": 44.16,
+    "macd": -4.64,
+    "macd_signal": -3.64,
+    "macd_hist": -1.0,
+    "macd_hist_prev": -0.92,
     "supertrend": 512.78,
     "supertrend_dir": "DOWN",
-    "atr14": 12.47,
-    "vol_last": 1816121,
-    "vol_avg20": 2490973,
-    "vol_ratio": 0.73,
+    "atr14": 13.46,
+    "vol_last": 4322722,
+    "vol_avg20": 2426610,
+    "vol_ratio": 1.78,
     "pivots": {
-     "P": 479.4,
-     "R1": 486.65,
-     "S1": 475.0,
-     "R2": 491.05,
-     "S2": 467.75,
-     "basis": "classic pivots on 2026-12-29 H/L/C"
+     "P": 480.03,
+     "R1": 490.12,
+     "S1": 467.72,
+     "R2": 502.43,
+     "S2": 457.63,
+     "basis": "classic pivots on 2026-12-30 H/L/C"
     },
     "last3": [
-     {
-      "date": "2026-12-24",
-      "o": 484.75,
-      "h": 490.5,
-      "l": 474.45,
-      "c": 475.1,
-      "v": 913343
-     },
      {
       "date": "2026-12-28",
       "o": 475.95,
@@ -1094,17 +1083,19 @@
       "l": 472.15,
       "c": 482.25,
       "v": 1816121
+     },
+     {
+      "date": "2026-12-30",
+      "o": 483.0,
+      "h": 492.35,
+      "l": 469.95,
+      "c": 477.8,
+      "v": 4322722
      }
     ],
-    "high3": 490.5,
+    "high3": 492.35,
     "low3": 469.15,
     "candles": [
-     {
-      "date": "2026-12-24",
-      "flags": [
-       "bearish engulfing"
-      ]
-     },
      {
       "date": "2026-12-28",
       "flags": []
@@ -1112,137 +1103,141 @@
      {
       "date": "2026-12-29",
       "flags": []
+     },
+     {
+      "date": "2026-12-30",
+      "flags": []
      }
     ],
     "crossover_20_50": null
    },
    "fno": {
-    "near_expiry": "2026-12-29",
-    "calendar_days_to_expiry": 0,
-    "fut_close": 480.6,
-    "fut_prev_close": 476.05,
-    "spot_underlying": 482.25,
+    "near_expiry": "2027-01-25",
+    "calendar_days_to_expiry": 26,
+    "fut_close": 477.9,
+    "fut_prev_close": 483.55,
+    "spot_underlying": 477.8,
     "lot_size": 1075,
-    "oi": 2881000,
-    "oi_change": -2724050,
-    "oi_change_pct": -48.6,
-    "fut_volume": 3784,
-    "fut_price_change_pct": 0.96,
-    "buildup": "SHORT COVERING",
-    "premium_vs_spot": -1.65,
-    "premium_pct": -0.34,
-    "next_expiry": "2027-01-25",
-    "next_oi": 25249600,
-    "next_oi_change": 2425200,
-    "rollover_pct": 89.76,
+    "oi": 25804300,
+    "oi_change": 554700,
+    "oi_change_pct": 2.2,
+    "fut_volume": 3531,
+    "fut_price_change_pct": -1.17,
+    "buildup": "SHORT BUILDUP",
+    "premium_vs_spot": 0.1,
+    "premium_pct": 0.02,
+    "next_expiry": "2027-02-23",
+    "next_oi": 238650,
+    "next_oi_change": 20425,
+    "rollover_pct": 0.92,
     "options": {
-     "expiry": "2026-12-29",
-     "call_oi_total": 6055475,
-     "put_oi_total": 3150825,
-     "pcr_oi": 0.52,
+     "expiry": "2027-01-25",
+     "call_oi_total": 4502100,
+     "put_oi_total": 4656900,
+     "pcr_oi": 1.03,
      "max_pain": 500.0,
      "top_call_oi": [
       {
        "strike": 500.0,
-       "oi": 1149175,
-       "oi_change": -8600,
-       "ltp": 0.05
+       "oi": 1473825,
+       "oi_change": 40850,
+       "ltp": 7.15
+      },
+      {
+       "strike": 580.0,
+       "oi": 681550,
+       "oi_change": 27950,
+       "ltp": 0.35
       },
       {
        "strike": 510.0,
-       "oi": 978250,
-       "oi_change": -10750,
-       "ltp": 0.05
+       "oi": 606300,
+       "oi_change": -50525,
+       "ltp": 4.85
       },
       {
-       "strike": 520.0,
-       "oi": 830975,
-       "oi_change": -55900,
-       "ltp": 0.05
+       "strike": 470.0,
+       "oi": 360125,
+       "oi_change": 2150,
+       "ltp": 19.5
       },
       {
-       "strike": 600.0,
-       "oi": 662200,
-       "oi_change": 177375,
-       "ltp": 0.05
-      },
-      {
-       "strike": 530.0,
-       "oi": 617050,
-       "oi_change": 0,
-       "ltp": 0.05
+       "strike": 550.0,
+       "oi": 288100,
+       "oi_change": 18275,
+       "ltp": 0.9
       }
      ],
      "top_put_oi": [
       {
-       "strike": 600.0,
-       "oi": 500950,
-       "oi_change": -340775,
-       "ltp": 120.05
-      },
-      {
-       "strike": 510.0,
-       "oi": 391300,
-       "oi_change": -25800,
-       "ltp": 30.4
-      },
-      {
-       "strike": 520.0,
-       "oi": 387000,
-       "oi_change": -10750,
-       "ltp": 40.35
-      },
-      {
        "strike": 470.0,
-       "oi": 347225,
-       "oi_change": -21500,
-       "ltp": 0.1
+       "oi": 970725,
+       "oi_change": 0,
+       "ltp": 11.65
       },
       {
-       "strike": 500.0,
-       "oi": 323575,
-       "oi_change": -58050,
-       "ltp": 20.0
+       "strike": 580.0,
+       "oi": 733150,
+       "oi_change": -1075,
+       "ltp": 103.65
+      },
+      {
+       "strike": 550.0,
+       "oi": 725625,
+       "oi_change": 1075,
+       "ltp": 57.0
+      },
+      {
+       "strike": 460.0,
+       "oi": 618125,
+       "oi_change": 20425,
+       "ltp": 8.0
+      },
+      {
+       "strike": 450.0,
+       "oi": 447200,
+       "oi_change": -2150,
+       "ltp": 6.15
       }
      ],
      "top_call_oi_added": [
       {
-       "strike": 600.0,
-       "oi": 662200,
-       "oi_change": 177375,
-       "ltp": 0.05
+       "strike": 490.0,
+       "oi": 219300,
+       "oi_change": 96750,
+       "ltp": 10.4
       },
       {
-       "strike": 580.0,
-       "oi": 291325,
-       "oi_change": 0,
-       "ltp": 0.05
+       "strike": 500.0,
+       "oi": 1473825,
+       "oi_change": 40850,
+       "ltp": 7.15
       },
       {
-       "strike": 460.0,
-       "oi": 17200,
-       "oi_change": 0,
-       "ltp": 14.1
+       "strike": 530.0,
+       "oi": 177375,
+       "oi_change": 35475,
+       "ltp": 2.25
       }
      ],
      "top_put_oi_added": [
       {
+       "strike": 480.0,
+       "oi": 408500,
+       "oi_change": 38700,
+       "ltp": 15.95
+      },
+      {
        "strike": 460.0,
-       "oi": 76325,
+       "oi": 618125,
+       "oi_change": 20425,
+       "ltp": 8.0
+      },
+      {
+       "strike": 495.0,
+       "oi": 9675,
        "oi_change": 9675,
-       "ltp": 0.3
-      },
-      {
-       "strike": 420.0,
-       "oi": 50525,
-       "oi_change": 0,
-       "ltp": 0.05
-      },
-      {
-       "strike": 570.0,
-       "oi": 0,
-       "oi_change": 0,
-       "ltp": 100.15
+       "ltp": 15.85
       }
      ]
     }
@@ -1252,39 +1247,31 @@
    "in_fo_ban": false,
    "technicals": {
     "sessions_of_history": 223,
-    "sma20": 1281.02,
-    "sma50": 1286.54,
-    "sma200": 1307.78,
+    "sma20": 1273.6,
+    "sma50": 1286.65,
+    "sma200": 1306.86,
     "dma200_note": null,
-    "rsi14": 28.68,
-    "rsi14_prev": 30.78,
-    "macd": -24.71,
-    "macd_signal": -16.88,
-    "macd_hist": -7.83,
-    "macd_hist_prev": -8.8,
-    "supertrend": 1287.43,
+    "rsi14": 28.61,
+    "rsi14_prev": 28.68,
+    "macd": -25.22,
+    "macd_signal": -18.55,
+    "macd_hist": -6.67,
+    "macd_hist_prev": -7.83,
+    "supertrend": 1284.7,
     "supertrend_dir": "DOWN",
-    "atr14": 21.84,
-    "vol_last": 9867865,
-    "vol_avg20": 15053084,
-    "vol_ratio": 0.66,
+    "atr14": 22.75,
+    "vol_last": 20770317,
+    "vol_avg20": 14877069,
+    "vol_ratio": 1.4,
     "pivots": {
-     "P": 1221.6,
-     "R1": 1230.4,
-     "S1": 1212.2,
-     "R2": 1239.8,
-     "S2": 1203.4,
-     "basis": "classic pivots on 2026-12-29 H/L/C"
+     "P": 1217.87,
+     "R1": 1234.73,
+     "S1": 1203.83,
+     "R2": 1248.77,
+     "S2": 1186.97,
+     "basis": "classic pivots on 2026-12-30 H/L/C"
     },
     "last3": [
-     {
-      "date": "2026-12-24",
-      "o": 1235.0,
-      "h": 1235.6,
-      "l": 1223.0,
-      "c": 1228.8,
-      "v": 8846107
-     },
      {
       "date": "2026-12-28",
       "o": 1228.0,
@@ -1300,15 +1287,19 @@
       "l": 1212.8,
       "c": 1221.0,
       "v": 9867865
+     },
+     {
+      "date": "2026-12-30",
+      "o": 1223.0,
+      "h": 1231.9,
+      "l": 1201.0,
+      "c": 1220.7,
+      "v": 20770317
      }
     ],
     "high3": 1237.7,
-    "low3": 1212.8,
+    "low3": 1201.0,
     "candles": [
-     {
-      "date": "2026-12-24",
-      "flags": []
-     },
      {
       "date": "2026-12-28",
       "flags": []
@@ -1318,137 +1309,144 @@
       "flags": [
        "bearish engulfing"
       ]
+     },
+     {
+      "date": "2026-12-30",
+      "flags": [
+       "doji",
+       "hammer-like"
+      ]
      }
     ],
     "crossover_20_50": "20/50 DMA crossover within last 5 sessions"
    },
    "fno": {
-    "near_expiry": "2026-12-29",
-    "calendar_days_to_expiry": 0,
-    "fut_close": 1215.9,
-    "fut_prev_close": 1229.1,
-    "spot_underlying": 1220.98,
+    "near_expiry": "2027-01-25",
+    "calendar_days_to_expiry": 26,
+    "fut_close": 1224.5,
+    "fut_prev_close": 1224.4,
+    "spot_underlying": 1220.67,
     "lot_size": 500,
-    "oi": 11371500,
-    "oi_change": -23330500,
-    "oi_change_pct": -67.23,
-    "fut_volume": 66588,
-    "fut_price_change_pct": -1.07,
-    "buildup": "LONG UNWINDING",
-    "premium_vs_spot": -5.08,
-    "premium_pct": -0.42,
-    "next_expiry": "2027-01-25",
-    "next_oi": 208005500,
-    "next_oi_change": 27219500,
-    "rollover_pct": 94.82,
+    "oi": 199894500,
+    "oi_change": -8111000,
+    "oi_change_pct": -3.9,
+    "fut_volume": 45254,
+    "fut_price_change_pct": 0.01,
+    "buildup": "SHORT COVERING",
+    "premium_vs_spot": 3.83,
+    "premium_pct": 0.31,
+    "next_expiry": "2027-02-23",
+    "next_oi": 29031500,
+    "next_oi_change": 173500,
+    "rollover_pct": 12.68,
     "options": {
-     "expiry": "2026-12-29",
-     "call_oi_total": 72825500,
-     "put_oi_total": 30059000,
-     "pcr_oi": 0.41,
-     "max_pain": 1300.0,
+     "expiry": "2027-01-25",
+     "call_oi_total": 58587500,
+     "put_oi_total": 40667500,
+     "pcr_oi": 0.69,
+     "max_pain": 1250.0,
      "top_call_oi": [
       {
-       "strike": 1350.0,
-       "oi": 11801500,
-       "oi_change": -1038000,
-       "ltp": 0.05
+       "strike": 1250.0,
+       "oi": 8981000,
+       "oi_change": 1395500,
+       "ltp": 17.15
       },
       {
        "strike": 1400.0,
-       "oi": 7009500,
-       "oi_change": -1174500,
-       "ltp": 0.05
-      },
-      {
-       "strike": 1340.0,
-       "oi": 6020500,
-       "oi_change": -767000,
-       "ltp": 0.05
+       "oi": 8116500,
+       "oi_change": -207000,
+       "ltp": 1.25
       },
       {
        "strike": 1300.0,
-       "oi": 4458000,
-       "oi_change": -2101500,
-       "ltp": 0.05
+       "oi": 7290000,
+       "oi_change": 274500,
+       "ltp": 6.55
       },
       {
-       "strike": 1380.0,
-       "oi": 4174500,
-       "oi_change": -352500,
-       "ltp": 0.05
+       "strike": 1240.0,
+       "oi": 4287000,
+       "oi_change": -39000,
+       "ltp": 22.3
+      },
+      {
+       "strike": 1230.0,
+       "oi": 3551500,
+       "oi_change": 23500,
+       "ltp": 26.9
       }
      ],
      "top_put_oi": [
       {
-       "strike": 1350.0,
-       "oi": 2653000,
-       "oi_change": -498000,
-       "ltp": 134.9
-      },
-      {
-       "strike": 1400.0,
-       "oi": 2627000,
-       "oi_change": -476500,
-       "ltp": 186.4
-      },
-      {
-       "strike": 1380.0,
-       "oi": 2541000,
-       "oi_change": -245000,
-       "ltp": 163.9
+       "strike": 1200.0,
+       "oi": 3985000,
+       "oi_change": 112500,
+       "ltp": 19.55
       },
       {
        "strike": 1250.0,
-       "oi": 1820500,
-       "oi_change": -362500,
-       "ltp": 34.95
+       "oi": 3947000,
+       "oi_change": -30500,
+       "ltp": 42.95
       },
       {
-       "strike": 1300.0,
-       "oi": 1476500,
-       "oi_change": -805500,
-       "ltp": 84.55
+       "strike": 1240.0,
+       "oi": 3302500,
+       "oi_change": -309500,
+       "ltp": 36.9
+      },
+      {
+       "strike": 1220.0,
+       "oi": 3007500,
+       "oi_change": 265500,
+       "ltp": 27.25
+      },
+      {
+       "strike": 1230.0,
+       "oi": 2899500,
+       "oi_change": -87500,
+       "ltp": 31.75
       }
      ],
      "top_call_oi_added": [
       {
-       "strike": 1220.0,
-       "oi": 514500,
-       "oi_change": 116500,
-       "ltp": 0.05
+       "strike": 1250.0,
+       "oi": 8981000,
+       "oi_change": 1395500,
+       "ltp": 17.15
       },
       {
-       "strike": 1000.0,
-       "oi": 106000,
-       "oi_change": 55000,
-       "ltp": 218.0
+       "strike": 1200.0,
+       "oi": 2445500,
+       "oi_change": 345000,
+       "ltp": 41.85
       },
       {
-       "strike": 1560.0,
-       "oi": 453000,
-       "oi_change": 21000,
-       "ltp": 0.05
+       "strike": 1300.0,
+       "oi": 7290000,
+       "oi_change": 274500,
+       "ltp": 6.55
       }
      ],
      "top_put_oi_added": [
       {
-       "strike": 1500.0,
-       "oi": 317000,
-       "oi_change": 82500,
-       "ltp": 285.85
+       "strike": 1170.0,
+       "oi": 944500,
+       "oi_change": 510000,
+       "ltp": 10.65
       },
       {
-       "strike": 1000.0,
-       "oi": 111000,
-       "oi_change": 10500,
-       "ltp": 0.05
+       "strike": 1220.0,
+       "oi": 3007500,
+       "oi_change": 265500,
+       "ltp": 27.25
       },
       {
        "strike": 1120.0,
-       "oi": 80000,
-       "oi_change": 3000,
-       "ltp": 0.05
+       "oi": 690000,
+       "oi_change": 250500,
+       "ltp": 3.65
       }
      ]
     }
@@ -1458,39 +1456,31 @@
    "in_fo_ban": false,
    "technicals": {
     "sessions_of_history": 223,
-    "sma20": 1127.96,
-    "sma50": 1079.57,
-    "sma200": 1228.37,
+    "sma20": 1124.99,
+    "sma50": 1078.57,
+    "sma200": 1226.97,
     "dma200_note": null,
-    "rsi14": 39.55,
-    "rsi14_prev": 47.4,
-    "macd": 6.0,
-    "macd_signal": 13.33,
-    "macd_hist": -7.34,
-    "macd_hist_prev": -4.43,
+    "rsi14": 40.57,
+    "rsi14_prev": 39.55,
+    "macd": 2.44,
+    "macd_signal": 11.15,
+    "macd_hist": -8.71,
+    "macd_hist_prev": -7.34,
     "supertrend": 1049.59,
     "supertrend_dir": "UP",
-    "atr14": 29.92,
-    "vol_last": 977385,
-    "vol_avg20": 1299202,
-    "vol_ratio": 0.75,
+    "atr14": 32.09,
+    "vol_last": 697867,
+    "vol_avg20": 1198157,
+    "vol_ratio": 0.58,
     "pivots": {
-     "P": 1082.3,
-     "R1": 1094.6,
-     "S1": 1061.5,
-     "R2": 1115.4,
-     "S2": 1049.2,
-     "basis": "classic pivots on 2026-12-29 H/L/C"
+     "P": 1067.57,
+     "R1": 1097.93,
+     "S1": 1046.33,
+     "R2": 1119.17,
+     "S2": 1015.97,
+     "basis": "classic pivots on 2026-12-30 H/L/C"
     },
     "last3": [
-     {
-      "date": "2026-12-24",
-      "o": 1124.0,
-      "h": 1133.8,
-      "l": 1113.8,
-      "c": 1119.8,
-      "v": 558951
-     },
      {
       "date": "2026-12-28",
       "o": 1115.1,
@@ -1506,17 +1496,19 @@
       "l": 1070.0,
       "c": 1073.8,
       "v": 977385
+     },
+     {
+      "date": "2026-12-30",
+      "o": 1074.1,
+      "h": 1088.8,
+      "l": 1037.2,
+      "c": 1076.7,
+      "v": 697867
      }
     ],
-    "high3": 1133.8,
-    "low3": 1070.0,
+    "high3": 1117.6,
+    "low3": 1037.2,
     "candles": [
-     {
-      "date": "2026-12-24",
-      "flags": [
-       "shooting-star-like"
-      ]
-     },
      {
       "date": "2026-12-28",
       "flags": []
@@ -1524,137 +1516,144 @@
      {
       "date": "2026-12-29",
       "flags": []
+     },
+     {
+      "date": "2026-12-30",
+      "flags": [
+       "doji",
+       "hammer-like"
+      ]
      }
     ],
     "crossover_20_50": null
    },
    "fno": {
-    "near_expiry": "2026-12-29",
-    "calendar_days_to_expiry": 0,
-    "fut_close": 1071.4,
-    "fut_prev_close": 1101.1,
-    "spot_underlying": 1073.78,
+    "near_expiry": "2027-01-25",
+    "calendar_days_to_expiry": 26,
+    "fut_close": 1053.3,
+    "fut_prev_close": 1078.6,
+    "spot_underlying": 1076.54,
     "lot_size": 425,
-    "oi": 721650,
-    "oi_change": -886550,
-    "oi_change_pct": -55.13,
-    "fut_volume": 3435,
-    "fut_price_change_pct": -2.7,
+    "oi": 5287850,
+    "oi_change": -88400,
+    "oi_change_pct": -1.64,
+    "fut_volume": 2213,
+    "fut_price_change_pct": -2.35,
     "buildup": "LONG UNWINDING",
-    "premium_vs_spot": -2.38,
-    "premium_pct": -0.22,
-    "next_expiry": "2027-01-25",
-    "next_oi": 5376250,
-    "next_oi_change": 518075,
-    "rollover_pct": 88.17,
+    "premium_vs_spot": -23.24,
+    "premium_pct": -2.16,
+    "next_expiry": "2027-02-23",
+    "next_oi": 382075,
+    "next_oi_change": 35275,
+    "rollover_pct": 6.74,
     "options": {
-     "expiry": "2026-12-29",
-     "call_oi_total": 3388100,
-     "put_oi_total": 1879350,
-     "pcr_oi": 0.55,
-     "max_pain": 1120.0,
+     "expiry": "2027-01-25",
+     "call_oi_total": 2674950,
+     "put_oi_total": 1640075,
+     "pcr_oi": 0.61,
+     "max_pain": 1100.0,
      "top_call_oi": [
       {
        "strike": 1200.0,
-       "oi": 662575,
-       "oi_change": -190825,
-       "ltp": 0.05
+       "oi": 667675,
+       "oi_change": 93075,
+       "ltp": 6.1
+      },
+      {
+       "strike": 1100.0,
+       "oi": 598400,
+       "oi_change": 28475,
+       "ltp": 21.8
       },
       {
        "strike": 1140.0,
-       "oi": 517650,
-       "oi_change": -73100,
-       "ltp": 0.05
+       "oi": 249050,
+       "oi_change": 11475,
+       "ltp": 12.85
       },
       {
-       "strike": 1180.0,
-       "oi": 511700,
-       "oi_change": -36975,
-       "ltp": 0.05
+       "strike": 1060.0,
+       "oi": 237150,
+       "oi_change": 215900,
+       "ltp": 36.3
       },
       {
        "strike": 1160.0,
-       "oi": 382925,
-       "oi_change": -73950,
-       "ltp": 0.05
-      },
-      {
-       "strike": 1040.0,
-       "oi": 217600,
-       "oi_change": -2125,
-       "ltp": 31.0
+       "oi": 145350,
+       "oi_change": 29750,
+       "ltp": 9.95
       }
      ],
      "top_put_oi": [
       {
-       "strike": 1140.0,
-       "oi": 312375,
-       "oi_change": -25075,
-       "ltp": 68.3
-      },
-      {
-       "strike": 1120.0,
-       "oi": 208675,
-       "oi_change": -15725,
-       "ltp": 48.7
-      },
-      {
-       "strike": 1040.0,
-       "oi": 189975,
-       "oi_change": -19125,
-       "ltp": 0.15
+       "strike": 1100.0,
+       "oi": 211225,
+       "oi_change": -17000,
+       "ltp": 68.2
       },
       {
        "strike": 1000.0,
        "oi": 181900,
-       "oi_change": -31025,
-       "ltp": 0.05
+       "oi_change": 6800,
+       "ltp": 18.7
       },
       {
-       "strike": 1060.0,
-       "oi": 177225,
-       "oi_change": -58225,
-       "ltp": 0.05
+       "strike": 1200.0,
+       "oi": 180625,
+       "oi_change": -2975,
+       "ltp": 146.25
+      },
+      {
+       "strike": 1280.0,
+       "oi": 155550,
+       "oi_change": 0,
+       "ltp": 220.65
+      },
+      {
+       "strike": 1140.0,
+       "oi": 136000,
+       "oi_change": -850,
+       "ltp": 96.3
       }
      ],
      "top_call_oi_added": [
       {
-       "strike": 900.0,
-       "oi": 2125,
-       "oi_change": 0,
-       "ltp": 219.6
+       "strike": 1060.0,
+       "oi": 237150,
+       "oi_change": 215900,
+       "ltp": 36.3
       },
       {
-       "strike": 940.0,
-       "oi": 425,
-       "oi_change": 0,
-       "ltp": 106.7
+       "strike": 1200.0,
+       "oi": 667675,
+       "oi_change": 93075,
+       "ltp": 6.1
       },
       {
-       "strike": 880.0,
-       "oi": 425,
-       "oi_change": 0,
-       "ltp": 256.2
+       "strike": 1080.0,
+       "oi": 110925,
+       "oi_change": 62475,
+       "ltp": 28.2
       }
      ],
      "top_put_oi_added": [
       {
-       "strike": 800.0,
-       "oi": 4250,
-       "oi_change": 0,
-       "ltp": 0.05
+       "strike": 1040.0,
+       "oi": 111350,
+       "oi_change": 21250,
+       "ltp": 34.4
       },
       {
-       "strike": 1320.0,
-       "oi": 0,
-       "oi_change": 0,
-       "ltp": 250.9
+       "strike": 900.0,
+       "oi": 30175,
+       "oi_change": 17000,
+       "ltp": 3.7
       },
       {
-       "strike": 1260.0,
-       "oi": 0,
-       "oi_change": 0,
-       "ltp": 254.8
+       "strike": 1060.0,
+       "oi": 108800,
+       "oi_change": 15300,
+       "ltp": 44.85
       }
      ]
     }
@@ -1664,39 +1663,31 @@
    "in_fo_ban": false,
    "technicals": {
     "sessions_of_history": 223,
-    "sma20": 19985.5,
-    "sma50": 19427.98,
-    "sma200": 18106.6,
+    "sma20": 19992.25,
+    "sma50": 19438.66,
+    "sma200": 18132.85,
     "dma200_note": null,
-    "rsi14": 53.05,
-    "rsi14_prev": 49.68,
-    "macd": 72.59,
-    "macd_signal": 131.27,
-    "macd_hist": -58.68,
-    "macd_hist_prev": -76.75,
+    "rsi14": 60.48,
+    "rsi14_prev": 53.05,
+    "macd": 115.91,
+    "macd_signal": 128.2,
+    "macd_hist": -12.28,
+    "macd_hist_prev": -58.68,
     "supertrend": 18740.24,
     "supertrend_dir": "UP",
-    "atr14": 509.46,
-    "vol_last": 67593,
-    "vol_avg20": 106502,
-    "vol_ratio": 0.63,
+    "atr14": 542.02,
+    "vol_last": 165800,
+    "vol_avg20": 97275,
+    "vol_ratio": 1.7,
     "pivots": {
-     "P": 19740.0,
-     "R1": 20020.0,
-     "S1": 19600.0,
-     "R2": 20160.0,
-     "S2": 19320.0,
-     "basis": "classic pivots on 2026-12-29 H/L/C"
+     "P": 20121.67,
+     "R1": 20678.33,
+     "S1": 19843.33,
+     "R2": 20956.67,
+     "S2": 19286.67,
+     "basis": "classic pivots on 2026-12-30 H/L/C"
     },
     "last3": [
-     {
-      "date": "2026-12-24",
-      "o": 19505.0,
-      "h": 19670.0,
-      "l": 19315.0,
-      "c": 19440.0,
-      "v": 37479
-     },
      {
       "date": "2026-12-28",
       "o": 19400.0,
@@ -1712,15 +1703,19 @@
       "l": 19460.0,
       "c": 19880.0,
       "v": 67593
+     },
+     {
+      "date": "2026-12-30",
+      "o": 19935.0,
+      "h": 20400.0,
+      "l": 19565.0,
+      "c": 20400.0,
+      "v": 165800
      }
     ],
-    "high3": 19880.0,
+    "high3": 20400.0,
     "low3": 19250.0,
     "candles": [
-     {
-      "date": "2026-12-24",
-      "flags": []
-     },
      {
       "date": "2026-12-28",
       "flags": [
@@ -1730,137 +1725,143 @@
      {
       "date": "2026-12-29",
       "flags": []
+     },
+     {
+      "date": "2026-12-30",
+      "flags": [
+       "gap up"
+      ]
      }
     ],
     "crossover_20_50": null
    },
    "fno": {
-    "near_expiry": "2026-12-29",
-    "calendar_days_to_expiry": 0,
-    "fut_close": 19760.0,
-    "fut_prev_close": 19560.0,
-    "spot_underlying": 19867.12,
+    "near_expiry": "2027-01-25",
+    "calendar_days_to_expiry": 26,
+    "fut_close": 19905.0,
+    "fut_prev_close": 19895.0,
+    "spot_underlying": 20380.37,
     "lot_size": 25,
-    "oi": 115125,
-    "oi_change": -148275,
-    "oi_change_pct": -56.29,
-    "fut_volume": 8717,
-    "fut_price_change_pct": 1.02,
+    "oi": 793900,
+    "oi_change": -30000,
+    "oi_change_pct": -3.64,
+    "fut_volume": 3915,
+    "fut_price_change_pct": 0.05,
     "buildup": "SHORT COVERING",
-    "premium_vs_spot": -107.12,
-    "premium_pct": -0.54,
-    "next_expiry": "2027-01-25",
-    "next_oi": 823900,
-    "next_oi_change": 126875,
-    "rollover_pct": 87.74,
+    "premium_vs_spot": -475.37,
+    "premium_pct": -2.33,
+    "next_expiry": "2027-02-23",
+    "next_oi": 17400,
+    "next_oi_change": 675,
+    "rollover_pct": 2.14,
     "options": {
-     "expiry": "2026-12-29",
-     "call_oi_total": 241600,
-     "put_oi_total": 207775,
-     "pcr_oi": 0.86,
-     "max_pain": 20000.0,
+     "expiry": "2027-01-25",
+     "call_oi_total": 195575,
+     "put_oi_total": 116275,
+     "pcr_oi": 0.59,
+     "max_pain": 19500.0,
      "top_call_oi": [
       {
-       "strike": 20500.0,
-       "oi": 49250,
-       "oi_change": -5375,
-       "ltp": 0.05
-      },
-      {
        "strike": 20000.0,
-       "oi": 37625,
-       "oi_change": -18750,
-       "ltp": 0.15
-      },
-      {
-       "strike": 20250.0,
-       "oi": 28650,
-       "oi_change": -28675,
-       "ltp": 0.2
-      },
-      {
-       "strike": 19000.0,
-       "oi": 25075,
-       "oi_change": -5325,
-       "ltp": 809.6
+       "oi": 34550,
+       "oi_change": 4250,
+       "ltp": 619.5
       },
       {
        "strike": 21000.0,
-       "oi": 16475,
-       "oi_change": -6075,
-       "ltp": 0.05
+       "oi": 33150,
+       "oi_change": -100,
+       "ltp": 293.65
+      },
+      {
+       "strike": 19500.0,
+       "oi": 22400,
+       "oi_change": -850,
+       "ltp": 872.8
+      },
+      {
+       "strike": 19750.0,
+       "oi": 21200,
+       "oi_change": -1050,
+       "ltp": 733.3
+      },
+      {
+       "strike": 19250.0,
+       "oi": 20975,
+       "oi_change": 125,
+       "ltp": 995.4
       }
      ],
      "top_put_oi": [
       {
-       "strike": 19000.0,
-       "oi": 31850,
-       "oi_change": -2450,
-       "ltp": 0.75
+       "strike": 18000.0,
+       "oi": 38025,
+       "oi_change": -1075,
+       "ltp": 106.0
       },
       {
        "strike": 20000.0,
-       "oi": 28275,
-       "oi_change": -13200,
-       "ltp": 207.9
+       "oi": 18325,
+       "oi_change": -700,
+       "ltp": 736.7
       },
       {
-       "strike": 20500.0,
-       "oi": 17925,
-       "oi_change": -1625,
-       "ltp": 900.0
+       "strike": 19000.0,
+       "oi": 15725,
+       "oi_change": -450,
+       "ltp": 310.9
+      },
+      {
+       "strike": 19500.0,
+       "oi": 9500,
+       "oi_change": 875,
+       "ltp": 485.45
       },
       {
        "strike": 18500.0,
-       "oi": 17400,
-       "oi_change": -1925,
-       "ltp": 0.65
-      },
-      {
-       "strike": 18000.0,
-       "oi": 17225,
-       "oi_change": -7575,
-       "ltp": 0.45
+       "oi": 6475,
+       "oi_change": -2100,
+       "ltp": 183.85
       }
      ],
      "top_call_oi_added": [
       {
-       "strike": 18750.0,
-       "oi": 4000,
-       "oi_change": 25,
-       "ltp": 1075.0
+       "strike": 22000.0,
+       "oi": 15000,
+       "oi_change": 4350,
+       "ltp": 133.05
       },
       {
-       "strike": 15000.0,
-       "oi": 50,
-       "oi_change": 0,
-       "ltp": 5170.95
+       "strike": 20000.0,
+       "oi": 34550,
+       "oi_change": 4250,
+       "ltp": 619.5
       },
       {
-       "strike": 17250.0,
-       "oi": 25,
-       "oi_change": 0,
-       "ltp": 1786.5
+       "strike": 21500.0,
+       "oi": 4600,
+       "oi_change": 1250,
+       "ltp": 199.4
       }
      ],
      "top_put_oi_added": [
       {
-       "strike": 21750.0,
-       "oi": 0,
-       "oi_change": 0,
-       "ltp": 2885.9
+       "strike": 15000.0,
+       "oi": 1875,
+       "oi_change": 1850,
+       "ltp": 17.75
       },
       {
-       "strike": 21250.0,
-       "oi": 0,
-       "oi_change": 0,
-       "ltp": 2522.0
+       "strike": 19500.0,
+       "oi": 9500,
+       "oi_change": 875,
+       "ltp": 485.45
       },
       {
-       "strike": 23000.0,
-       "oi": 200,
-       "oi_change": 0,
-       "ltp": 3500.0
+       "strike": 19750.0,
+       "oi": 2450,
+       "oi_change": 850,
+       "ltp": 609.45
       }
      ]
     }
@@ -1870,39 +1871,31 @@
    "in_fo_ban": false,
    "technicals": {
     "sessions_of_history": 223,
-    "sma20": 419.15,
-    "sma50": 400.48,
-    "sma200": 410.97,
+    "sma20": 418.23,
+    "sma50": 400.89,
+    "sma200": 410.63,
     "dma200_note": null,
-    "rsi14": 39.49,
-    "rsi14_prev": 49.68,
-    "macd": 2.78,
-    "macd_signal": 5.77,
-    "macd_hist": -2.99,
-    "macd_hist_prev": -1.86,
-    "supertrend": 434.56,
+    "rsi14": 40.63,
+    "rsi14_prev": 39.49,
+    "macd": 1.37,
+    "macd_signal": 4.89,
+    "macd_hist": -3.52,
+    "macd_hist_prev": -2.99,
+    "supertrend": 429.38,
     "supertrend_dir": "DOWN",
-    "atr14": 9.71,
-    "vol_last": 16177036,
-    "vol_avg20": 12348128,
-    "vol_ratio": 1.31,
+    "atr14": 9.73,
+    "vol_last": 21130986,
+    "vol_avg20": 11560154,
+    "vol_ratio": 1.83,
     "pivots": {
-     "P": 403.62,
-     "R1": 409.38,
-     "S1": 394.23,
-     "R2": 418.77,
-     "S2": 388.47,
-     "basis": "classic pivots on 2026-12-29 H/L/C"
+     "P": 400.52,
+     "R1": 405.83,
+     "S1": 395.88,
+     "R2": 410.47,
+     "S2": 390.57,
+     "basis": "classic pivots on 2026-12-30 H/L/C"
     },
     "last3": [
-     {
-      "date": "2026-12-24",
-      "o": 424.85,
-      "h": 426.5,
-      "l": 408.5,
-      "c": 412.4,
-      "v": 18519719
-     },
      {
       "date": "2026-12-28",
       "o": 412.4,
@@ -1918,15 +1911,19 @@
       "l": 397.85,
       "c": 400.0,
       "v": 16177036
+     },
+     {
+      "date": "2026-12-30",
+      "o": 400.0,
+      "h": 405.15,
+      "l": 395.2,
+      "c": 401.2,
+      "v": 21130986
      }
     ],
-    "high3": 426.5,
-    "low3": 397.85,
+    "high3": 414.0,
+    "low3": 395.2,
     "candles": [
-     {
-      "date": "2026-12-24",
-      "flags": []
-     },
      {
       "date": "2026-12-28",
       "flags": [
@@ -1937,137 +1934,141 @@
      {
       "date": "2026-12-29",
       "flags": []
+     },
+     {
+      "date": "2026-12-30",
+      "flags": []
      }
     ],
     "crossover_20_50": null
    },
    "fno": {
-    "near_expiry": "2026-12-29",
-    "calendar_days_to_expiry": 0,
-    "fut_close": 399.4,
-    "fut_prev_close": 411.2,
-    "spot_underlying": 399.96,
+    "near_expiry": "2027-01-25",
+    "calendar_days_to_expiry": 26,
+    "fut_close": 402.05,
+    "fut_prev_close": 401.65,
+    "spot_underlying": 401.19,
     "lot_size": 1425,
-    "oi": 9557475,
-    "oi_change": -8219400,
-    "oi_change_pct": -46.24,
-    "fut_volume": 10250,
-    "fut_price_change_pct": -2.87,
-    "buildup": "LONG UNWINDING",
-    "premium_vs_spot": -0.56,
-    "premium_pct": -0.14,
-    "next_expiry": "2027-01-25",
-    "next_oi": 90706950,
-    "next_oi_change": 13538925,
-    "rollover_pct": 90.47,
+    "oi": 89340375,
+    "oi_change": -1366575,
+    "oi_change_pct": -1.51,
+    "fut_volume": 8548,
+    "fut_price_change_pct": 0.1,
+    "buildup": "SHORT COVERING",
+    "premium_vs_spot": 0.86,
+    "premium_pct": 0.21,
+    "next_expiry": "2027-02-23",
+    "next_oi": 2683275,
+    "next_oi_change": 109725,
+    "rollover_pct": 2.92,
     "options": {
-     "expiry": "2026-12-29",
-     "call_oi_total": 22603350,
-     "put_oi_total": 8554275,
-     "pcr_oi": 0.38,
+     "expiry": "2027-01-25",
+     "call_oi_total": 34517775,
+     "put_oi_total": 19801800,
+     "pcr_oi": 0.57,
      "max_pain": 410.0,
      "top_call_oi": [
       {
-       "strike": 430.0,
-       "oi": 4287825,
-       "oi_change": -1098675,
-       "ltp": 0.05
-      },
-      {
-       "strike": 435.0,
-       "oi": 2107575,
-       "oi_change": -31350,
-       "ltp": 0.05
-      },
-      {
-       "strike": 425.0,
-       "oi": 2022075,
-       "oi_change": -540075,
-       "ltp": 0.05
-      },
-      {
-       "strike": 440.0,
-       "oi": 1889550,
-       "oi_change": -84075,
-       "ltp": 0.05
-      },
-      {
        "strike": 420.0,
-       "oi": 1806900,
-       "oi_change": -477375,
-       "ltp": 0.05
+       "oi": 5387925,
+       "oi_change": 15675,
+       "ltp": 4.55
+      },
+      {
+       "strike": 430.0,
+       "oi": 3642300,
+       "oi_change": 145350,
+       "ltp": 2.8
+      },
+      {
+       "strike": 410.0,
+       "oi": 3234750,
+       "oi_change": 370500,
+       "ltp": 7.45
+      },
+      {
+       "strike": 400.0,
+       "oi": 3012450,
+       "oi_change": 215175,
+       "ltp": 11.8
+      },
+      {
+       "strike": 450.0,
+       "oi": 2969700,
+       "oi_change": 136800,
+       "ltp": 1.1
       }
      ],
      "top_put_oi": [
       {
-       "strike": 430.0,
-       "oi": 1041675,
-       "oi_change": -306375,
-       "ltp": 31.3
+       "strike": 420.0,
+       "oi": 2800125,
+       "oi_change": 141075,
+       "ltp": 22.55
       },
       {
        "strike": 400.0,
-       "oi": 880650,
-       "oi_change": -1634475,
-       "ltp": 0.55
+       "oi": 2634825,
+       "oi_change": 530100,
+       "ltp": 9.8
       },
       {
-       "strike": 425.0,
-       "oi": 789450,
-       "oi_change": -141075,
-       "ltp": 25.75
+       "strike": 410.0,
+       "oi": 1945125,
+       "oi_change": 68400,
+       "ltp": 15.05
       },
       {
-       "strike": 420.0,
-       "oi": 725325,
-       "oi_change": -712500,
-       "ltp": 20.95
+       "strike": 430.0,
+       "oi": 1932300,
+       "oi_change": 17100,
+       "ltp": 29.25
       },
       {
        "strike": 405.0,
-       "oi": 664050,
-       "oi_change": -209475,
-       "ltp": 4.85
+       "oi": 1338075,
+       "oi_change": 456000,
+       "ltp": 12.35
       }
      ],
      "top_call_oi_added": [
       {
-       "strike": 405.0,
-       "oi": 869250,
-       "oi_change": 205200,
-       "ltp": 0.05
+       "strike": 410.0,
+       "oi": 3234750,
+       "oi_change": 370500,
+       "ltp": 7.45
       },
       {
-       "strike": 450.0,
-       "oi": 1768425,
-       "oi_change": 15675,
-       "ltp": 0.05
+       "strike": 400.0,
+       "oi": 3012450,
+       "oi_change": 215175,
+       "ltp": 11.8
       },
       {
-       "strike": 470.0,
-       "oi": 1017450,
-       "oi_change": 12825,
-       "ltp": 0.05
+       "strike": 395.0,
+       "oi": 367650,
+       "oi_change": 203775,
+       "ltp": 14.3
       }
      ],
      "top_put_oi_added": [
       {
-       "strike": 380.0,
-       "oi": 582825,
-       "oi_change": 71250,
-       "ltp": 0.05
+       "strike": 400.0,
+       "oi": 2634825,
+       "oi_change": 530100,
+       "ltp": 9.8
       },
       {
-       "strike": 370.0,
-       "oi": 242250,
-       "oi_change": 4275,
-       "ltp": 0.05
+       "strike": 405.0,
+       "oi": 1338075,
+       "oi_change": 456000,
+       "ltp": 12.35
       },
       {
-       "strike": 360.0,
-       "oi": 209475,
-       "oi_change": 4275,
-       "ltp": 0.05
+       "strike": 395.0,
+       "oi": 1021725,
+       "oi_change": 384750,
+       "ltp": 7.8
       }
      ]
     }
@@ -2077,39 +2078,31 @@
    "in_fo_ban": false,
    "technicals": {
     "sessions_of_history": 223,
-    "sma20": 1856.58,
-    "sma50": 1787.74,
-    "sma200": 1739.0,
+    "sma20": 1843.36,
+    "sma50": 1787.43,
+    "sma200": 1740.09,
     "dma200_note": null,
-    "rsi14": 34.12,
-    "rsi14_prev": 37.78,
-    "macd": -22.49,
-    "macd_signal": 1.06,
-    "macd_hist": -23.55,
-    "macd_hist_prev": -21.62,
+    "rsi14": 33.13,
+    "rsi14_prev": 34.12,
+    "macd": -29.24,
+    "macd_signal": -5.0,
+    "macd_hist": -24.24,
+    "macd_hist_prev": -23.55,
     "supertrend": 1873.17,
     "supertrend_dir": "DOWN",
-    "atr14": 52.52,
-    "vol_last": 121601,
-    "vol_avg20": 429286,
-    "vol_ratio": 0.28,
+    "atr14": 52.64,
+    "vol_last": 840911,
+    "vol_avg20": 364633,
+    "vol_ratio": 2.31,
     "pivots": {
-     "P": 1711.6,
-     "R1": 1728.0,
-     "S1": 1687.2,
-     "R2": 1752.4,
-     "S2": 1670.8,
-     "basis": "classic pivots on 2026-12-29 H/L/C"
+     "P": 1710.5,
+     "R1": 1728.4,
+     "S1": 1674.7,
+     "R2": 1764.2,
+     "S2": 1656.8,
+     "basis": "classic pivots on 2026-12-30 H/L/C"
     },
     "last3": [
-     {
-      "date": "2026-12-24",
-      "o": 1797.4,
-      "h": 1810.7,
-      "l": 1750.0,
-      "c": 1760.0,
-      "v": 187180
-     },
      {
       "date": "2026-12-28",
       "o": 1755.0,
@@ -2125,15 +2118,19 @@
       "l": 1695.2,
       "c": 1703.6,
       "v": 121601
+     },
+     {
+      "date": "2026-12-30",
+      "o": 1701.5,
+      "h": 1746.3,
+      "l": 1692.6,
+      "c": 1692.6,
+      "v": 840911
      }
     ],
-    "high3": 1810.7,
-    "low3": 1695.2,
+    "high3": 1757.4,
+    "low3": 1692.6,
     "candles": [
-     {
-      "date": "2026-12-24",
-      "flags": []
-     },
      {
       "date": "2026-12-28",
       "flags": [
@@ -2143,137 +2140,143 @@
      {
       "date": "2026-12-29",
       "flags": []
+     },
+     {
+      "date": "2026-12-30",
+      "flags": [
+       "shooting-star-like"
+      ]
      }
     ],
     "crossover_20_50": null
    },
    "fno": {
-    "near_expiry": "2026-12-29",
-    "calendar_days_to_expiry": 0,
-    "fut_close": 1701.5,
-    "fut_prev_close": 1723.0,
-    "spot_underlying": 1703.6,
+    "near_expiry": "2027-01-25",
+    "calendar_days_to_expiry": 26,
+    "fut_close": 1725.7,
+    "fut_prev_close": 1712.6,
+    "spot_underlying": 1692.6,
     "lot_size": 350,
-    "oi": 325850,
-    "oi_change": -346150,
-    "oi_change_pct": -51.51,
-    "fut_volume": 1806,
-    "fut_price_change_pct": -1.25,
-    "buildup": "LONG UNWINDING",
-    "premium_vs_spot": -2.1,
-    "premium_pct": -0.12,
-    "next_expiry": "2027-01-25",
-    "next_oi": 3166450,
-    "next_oi_change": 352800,
-    "rollover_pct": 90.67,
+    "oi": 3156650,
+    "oi_change": -9800,
+    "oi_change_pct": -0.31,
+    "fut_volume": 2249,
+    "fut_price_change_pct": 0.76,
+    "buildup": "SHORT COVERING",
+    "premium_vs_spot": 33.1,
+    "premium_pct": 1.96,
+    "next_expiry": "2027-02-23",
+    "next_oi": 15050,
+    "next_oi_change": 1400,
+    "rollover_pct": 0.47,
     "options": {
-     "expiry": "2026-12-29",
-     "call_oi_total": 1535100,
-     "put_oi_total": 911050,
-     "pcr_oi": 0.59,
-     "max_pain": 1840.0,
+     "expiry": "2027-01-25",
+     "call_oi_total": 752150,
+     "put_oi_total": 649250,
+     "pcr_oi": 0.86,
+     "max_pain": 1740.0,
      "top_call_oi": [
       {
-       "strike": 2120.0,
-       "oi": 201950,
-       "oi_change": 0,
-       "ltp": 0.05
-      },
-      {
-       "strike": 2080.0,
-       "oi": 164150,
-       "oi_change": 0,
-       "ltp": 0.05
+       "strike": 1940.0,
+       "oi": 161700,
+       "oi_change": 154000,
+       "ltp": 6.9
       },
       {
        "strike": 1740.0,
-       "oi": 123200,
-       "oi_change": -1400,
-       "ltp": 0.05
+       "oi": 124950,
+       "oi_change": 11900,
+       "ltp": 51.5
       },
       {
-       "strike": 2020.0,
-       "oi": 110250,
-       "oi_change": 0,
-       "ltp": 0.05
+       "strike": 1800.0,
+       "oi": 109550,
+       "oi_change": -9800,
+       "ltp": 30.2
       },
       {
        "strike": 1900.0,
-       "oi": 107450,
-       "oi_change": -7000,
-       "ltp": 0.15
+       "oi": 75600,
+       "oi_change": 350,
+       "ltp": 9.7
+      },
+      {
+       "strike": 1700.0,
+       "oi": 72100,
+       "oi_change": 5250,
+       "ltp": 62.35
       }
      ],
      "top_put_oi": [
       {
-       "strike": 1900.0,
-       "oi": 90650,
-       "oi_change": -8050,
-       "ltp": 197.0
+       "strike": 1560.0,
+       "oi": 197400,
+       "oi_change": 35350,
+       "ltp": 8.65
       },
       {
-       "strike": 1500.0,
-       "oi": 81200,
-       "oi_change": -37100,
-       "ltp": 0.05
+       "strike": 1800.0,
+       "oi": 72450,
+       "oi_change": -8750,
+       "ltp": 108.7
       },
       {
-       "strike": 1780.0,
-       "oi": 55300,
-       "oi_change": -1400,
-       "ltp": 81.0
+       "strike": 1720.0,
+       "oi": 69300,
+       "oi_change": 17850,
+       "ltp": 53.75
       },
       {
-       "strike": 1740.0,
-       "oi": 52150,
-       "oi_change": -60900,
-       "ltp": 46.65
+       "strike": 1520.0,
+       "oi": 63350,
+       "oi_change": 1050,
+       "ltp": 5.05
       },
       {
-       "strike": 1920.0,
-       "oi": 45500,
-       "oi_change": -350,
-       "ltp": 220.55
+       "strike": 1700.0,
+       "oi": 43750,
+       "oi_change": 10150,
+       "ltp": 45.85
       }
      ],
      "top_call_oi_added": [
       {
-       "strike": 1820.0,
-       "oi": 33250,
-       "oi_change": 4200,
-       "ltp": 0.45
+       "strike": 1940.0,
+       "oi": 161700,
+       "oi_change": 154000,
+       "ltp": 6.9
       },
       {
-       "strike": 2120.0,
-       "oi": 201950,
-       "oi_change": 0,
-       "ltp": 0.05
+       "strike": 1720.0,
+       "oi": 32900,
+       "oi_change": 14000,
+       "ltp": 59.2
       },
       {
-       "strike": 1660.0,
-       "oi": 350,
-       "oi_change": 0,
-       "ltp": 80.0
+       "strike": 1740.0,
+       "oi": 124950,
+       "oi_change": 11900,
+       "ltp": 51.5
       }
      ],
      "top_put_oi_added": [
       {
-       "strike": 2120.0,
-       "oi": 350,
-       "oi_change": 0,
-       "ltp": 279.9
+       "strike": 1560.0,
+       "oi": 197400,
+       "oi_change": 35350,
+       "ltp": 8.65
       },
       {
-       "strike": 2160.0,
-       "oi": 2100,
-       "oi_change": 0,
-       "ltp": 321.7
+       "strike": 1720.0,
+       "oi": 69300,
+       "oi_change": 17850,
+       "ltp": 53.75
       },
       {
-       "strike": 2260.0,
-       "oi": 0,
-       "oi_change": 0,
-       "ltp": 432.35
+       "strike": 1740.0,
+       "oi": 30450,
+       "oi_change": 10500,
+       "ltp": 60.4
       }
      ]
     }
@@ -2283,39 +2286,31 @@
    "in_fo_ban": false,
    "technicals": {
     "sessions_of_history": 223,
-    "sma20": 2687.46,
-    "sma50": 2947.91,
-    "sma200": 3414.99,
+    "sma20": 2667.81,
+    "sma50": 2929.27,
+    "sma200": 3407.89,
     "dma200_note": null,
-    "rsi14": 37.73,
-    "rsi14_prev": 46.21,
-    "macd": -84.07,
-    "macd_signal": -103.15,
-    "macd_hist": 19.09,
-    "macd_hist_prev": 25.43,
-    "supertrend": 2845.92,
+    "rsi14": 27.64,
+    "rsi14_prev": 37.73,
+    "macd": -104.84,
+    "macd_signal": -103.49,
+    "macd_hist": -1.35,
+    "macd_hist_prev": 19.09,
+    "supertrend": 2775.71,
     "supertrend_dir": "DOWN",
-    "atr14": 92.61,
-    "vol_last": 1359067,
-    "vol_avg20": 1031220,
-    "vol_ratio": 1.32,
+    "atr14": 111.74,
+    "vol_last": 4817003,
+    "vol_avg20": 1073867,
+    "vol_ratio": 4.49,
     "pivots": {
-     "P": 2629.37,
-     "R1": 2681.43,
-     "S1": 2532.83,
-     "R2": 2777.97,
-     "S2": 2480.77,
-     "basis": "classic pivots on 2026-12-29 H/L/C"
+     "P": 2403.0,
+     "R1": 2505.0,
+     "S1": 2226.0,
+     "R2": 2682.0,
+     "S2": 2124.0,
+     "basis": "classic pivots on 2026-12-30 H/L/C"
     },
     "last3": [
-     {
-      "date": "2026-12-24",
-      "o": 2685.0,
-      "h": 2735.0,
-      "l": 2676.3,
-      "c": 2709.0,
-      "v": 1006259
-     },
      {
       "date": "2026-12-28",
       "o": 2695.2,
@@ -2331,17 +2326,19 @@
       "l": 2577.3,
       "c": 2584.9,
       "v": 1359067
+     },
+     {
+      "date": "2026-12-30",
+      "o": 2545.0,
+      "h": 2580.0,
+      "l": 2301.0,
+      "c": 2328.0,
+      "v": 4817003
      }
     ],
-    "high3": 2735.0,
-    "low3": 2577.3,
+    "high3": 2733.5,
+    "low3": 2301.0,
     "candles": [
-     {
-      "date": "2026-12-24",
-      "flags": [
-       "inside bar"
-      ]
-     },
      {
       "date": "2026-12-28",
       "flags": []
@@ -2349,137 +2346,143 @@
      {
       "date": "2026-12-29",
       "flags": []
+     },
+     {
+      "date": "2026-12-30",
+      "flags": [
+       "gap down"
+      ]
      }
     ],
     "crossover_20_50": null
    },
    "fno": {
-    "near_expiry": "2026-12-29",
-    "calendar_days_to_expiry": 0,
-    "fut_close": 2595.1,
-    "fut_prev_close": 2736.0,
-    "spot_underlying": 2587.73,
+    "near_expiry": "2027-01-25",
+    "calendar_days_to_expiry": 26,
+    "fut_close": 2311.2,
+    "fut_prev_close": 2612.3,
+    "spot_underlying": 2328.46,
     "lot_size": 150,
-    "oi": 473700,
-    "oi_change": -893250,
-    "oi_change_pct": -65.35,
-    "fut_volume": 10376,
-    "fut_price_change_pct": -5.15,
-    "buildup": "LONG UNWINDING",
-    "premium_vs_spot": 7.37,
-    "premium_pct": 0.28,
-    "next_expiry": "2027-01-25",
-    "next_oi": 3304200,
-    "next_oi_change": 796050,
-    "rollover_pct": 87.46,
+    "oi": 3919050,
+    "oi_change": 614850,
+    "oi_change_pct": 18.61,
+    "fut_volume": 16652,
+    "fut_price_change_pct": -11.53,
+    "buildup": "SHORT BUILDUP",
+    "premium_vs_spot": -17.26,
+    "premium_pct": -0.74,
+    "next_expiry": "2027-02-23",
+    "next_oi": 188250,
+    "next_oi_change": 100050,
+    "rollover_pct": 4.58,
     "options": {
-     "expiry": "2026-12-29",
-     "call_oi_total": 1008300,
-     "put_oi_total": 611700,
-     "pcr_oi": 0.61,
-     "max_pain": 2750.0,
+     "expiry": "2027-01-25",
+     "call_oi_total": 979350,
+     "put_oi_total": 622200,
+     "pcr_oi": 0.64,
+     "max_pain": 2400.0,
      "top_call_oi": [
       {
-       "strike": 3000.0,
-       "oi": 184350,
-       "oi_change": -35700,
-       "ltp": 0.25
+       "strike": 2500.0,
+       "oi": 201000,
+       "oi_change": 200850,
+       "ltp": 84.4
       },
       {
-       "strike": 2900.0,
-       "oi": 115050,
-       "oi_change": -25350,
-       "ltp": 0.1
+       "strike": 2600.0,
+       "oi": 168450,
+       "oi_change": 168450,
+       "ltp": 58.1
       },
       {
-       "strike": 3100.0,
-       "oi": 109650,
-       "oi_change": -12750,
-       "ltp": 0.3
+       "strike": 2400.0,
+       "oi": 163050,
+       "oi_change": 163050,
+       "ltp": 118.9
+      },
+      {
+       "strike": 2700.0,
+       "oi": 129300,
+       "oi_change": 125850,
+       "ltp": 39.85
       },
       {
        "strike": 2800.0,
-       "oi": 79800,
-       "oi_change": -28200,
-       "ltp": 0.25
-      },
-      {
-       "strike": 2750.0,
-       "oi": 75000,
-       "oi_change": -4050,
-       "ltp": 0.35
+       "oi": 84750,
+       "oi_change": 79800,
+       "ltp": 28.4
       }
      ],
      "top_put_oi": [
       {
+       "strike": 2100.0,
+       "oi": 198000,
+       "oi_change": 198000,
+       "ltp": 68.45
+      },
+      {
+       "strike": 2200.0,
+       "oi": 149850,
+       "oi_change": 138750,
+       "ltp": 101.4
+      },
+      {
        "strike": 2400.0,
-       "oi": 94200,
-       "oi_change": -3600,
-       "ltp": 0.05
+       "oi": 101400,
+       "oi_change": 100800,
+       "ltp": 206.05
       },
       {
        "strike": 2300.0,
-       "oi": 70200,
-       "oi_change": -3150,
-       "ltp": 0.05
+       "oi": 71850,
+       "oi_change": 65100,
+       "ltp": 149.45
       },
       {
-       "strike": 2800.0,
-       "oi": 55800,
-       "oi_change": -16200,
-       "ltp": 205.05
-      },
-      {
-       "strike": 2750.0,
-       "oi": 50700,
-       "oi_change": -300,
-       "ltp": 186.15
-      },
-      {
-       "strike": 2700.0,
-       "oi": 47850,
-       "oi_change": -19800,
-       "ltp": 92.3
+       "strike": 2500.0,
+       "oi": 39150,
+       "oi_change": 33000,
+       "ltp": 271.35
       }
      ],
      "top_call_oi_added": [
       {
-       "strike": 2650.0,
-       "oi": 12750,
-       "oi_change": 4800,
-       "ltp": 1.15
+       "strike": 2500.0,
+       "oi": 201000,
+       "oi_change": 200850,
+       "ltp": 84.4
       },
       {
        "strike": 2600.0,
-       "oi": 31200,
-       "oi_change": 1200,
-       "ltp": 7.2
+       "oi": 168450,
+       "oi_change": 168450,
+       "ltp": 58.1
       },
       {
-       "strike": 2550.0,
-       "oi": 300,
-       "oi_change": 300,
-       "ltp": 73.0
+       "strike": 2400.0,
+       "oi": 163050,
+       "oi_change": 163050,
+       "ltp": 118.9
       }
      ],
      "top_put_oi_added": [
       {
-       "strike": 3250.0,
-       "oi": 0,
-       "oi_change": 0,
-       "ltp": 270.1
+       "strike": 2100.0,
+       "oi": 198000,
+       "oi_change": 198000,
+       "ltp": 68.45
       },
       {
-       "strike": 3400.0,
-       "oi": 450,
-       "oi_change": 0,
-       "ltp": 746.0
+       "strike": 2200.0,
+       "oi": 149850,
+       "oi_change": 138750,
+       "ltp": 101.4
       },
       {
-       "strike": 3050.0,
-       "oi": 0,
-       "oi_change": 0,
-       "ltp": 183.5
+       "strike": 2400.0,
+       "oi": 101400,
+       "oi_change": 100800,
+       "ltp": 206.05
       }
      ]
     }
@@ -2489,39 +2492,31 @@
    "in_fo_ban": false,
    "technicals": {
     "sessions_of_history": 223,
-    "sma20": 538.92,
-    "sma50": 535.92,
-    "sma200": 563.34,
+    "sma20": 537.81,
+    "sma50": 535.74,
+    "sma200": 563.02,
     "dma200_note": null,
-    "rsi14": 42.15,
-    "rsi14_prev": 45.05,
-    "macd": -3.5,
-    "macd_signal": -1.96,
-    "macd_hist": -1.53,
-    "macd_hist_prev": -1.08,
-    "supertrend": 561.43,
+    "rsi14": 41.94,
+    "rsi14_prev": 42.15,
+    "macd": -4.15,
+    "macd_signal": -2.4,
+    "macd_hist": -1.75,
+    "macd_hist_prev": -1.53,
+    "supertrend": 555.1,
     "supertrend_dir": "DOWN",
-    "atr14": 11.51,
-    "vol_last": 1949720,
-    "vol_avg20": 2669896,
-    "vol_ratio": 0.73,
+    "atr14": 11.8,
+    "vol_last": 1772100,
+    "vol_avg20": 2512093,
+    "vol_ratio": 0.71,
     "pivots": {
-     "P": 525.42,
-     "R1": 528.38,
-     "S1": 519.48,
-     "R2": 534.32,
-     "S2": 516.52,
-     "basis": "classic pivots on 2026-12-29 H/L/C"
+     "P": 520.47,
+     "R1": 528.43,
+     "S1": 514.03,
+     "R2": 534.87,
+     "S2": 506.07,
+     "basis": "classic pivots on 2026-12-30 H/L/C"
     },
     "last3": [
-     {
-      "date": "2026-12-24",
-      "o": 534.8,
-      "h": 536.45,
-      "l": 531.4,
-      "c": 534.4,
-      "v": 1032857
-     },
      {
       "date": "2026-12-28",
       "o": 528.05,
@@ -2537,18 +2532,19 @@
       "l": 522.45,
       "c": 522.45,
       "v": 1949720
+     },
+     {
+      "date": "2026-12-30",
+      "o": 522.0,
+      "h": 526.9,
+      "l": 512.5,
+      "c": 522.0,
+      "v": 1772100
      }
     ],
-    "high3": 536.45,
-    "low3": 522.45,
+    "high3": 531.35,
+    "low3": 512.5,
     "candles": [
-     {
-      "date": "2026-12-24",
-      "flags": [
-       "doji",
-       "gap up"
-      ]
-     },
      {
       "date": "2026-12-28",
       "flags": [
@@ -2560,137 +2556,144 @@
       "flags": [
        "bearish engulfing"
       ]
+     },
+     {
+      "date": "2026-12-30",
+      "flags": [
+       "doji",
+       "gap down"
+      ]
      }
     ],
     "crossover_20_50": null
    },
    "fno": {
-    "near_expiry": "2026-12-29",
-    "calendar_days_to_expiry": 0,
-    "fut_close": 523.8,
-    "fut_prev_close": 528.4,
-    "spot_underlying": 522.8,
+    "near_expiry": "2027-01-25",
+    "calendar_days_to_expiry": 26,
+    "fut_close": 517.15,
+    "fut_prev_close": 526.5,
+    "spot_underlying": 521.86,
     "lot_size": 1225,
-    "oi": 2002875,
-    "oi_change": -3727675,
-    "oi_change_pct": -65.05,
-    "fut_volume": 4200,
-    "fut_price_change_pct": -0.87,
-    "buildup": "LONG UNWINDING",
-    "premium_vs_spot": 1.0,
-    "premium_pct": 0.19,
-    "next_expiry": "2027-01-25",
-    "next_oi": 18273325,
-    "next_oi_change": 3706850,
-    "rollover_pct": 90.12,
+    "oi": 18871125,
+    "oi_change": 597800,
+    "oi_change_pct": 3.27,
+    "fut_volume": 1681,
+    "fut_price_change_pct": -1.78,
+    "buildup": "SHORT BUILDUP",
+    "premium_vs_spot": -4.71,
+    "premium_pct": -0.9,
+    "next_expiry": "2027-02-23",
+    "next_oi": 504700,
+    "next_oi_change": 25725,
+    "rollover_pct": 2.6,
     "options": {
-     "expiry": "2026-12-29",
-     "call_oi_total": 7533750,
-     "put_oi_total": 5086200,
-     "pcr_oi": 0.68,
-     "max_pain": 540.0,
+     "expiry": "2027-01-25",
+     "call_oi_total": 7808150,
+     "put_oi_total": 6149500,
+     "pcr_oi": 0.79,
+     "max_pain": 530.0,
      "top_call_oi": [
       {
-       "strike": 550.0,
-       "oi": 1304625,
-       "oi_change": -268275,
-       "ltp": 0.05
+       "strike": 530.0,
+       "oi": 1396500,
+       "oi_change": 55125,
+       "ltp": 10.55
       },
       {
        "strike": 600.0,
-       "oi": 1063300,
-       "oi_change": -94325,
-       "ltp": 0.05
-      },
-      {
-       "strike": 570.0,
-       "oi": 825650,
-       "oi_change": -115150,
-       "ltp": 0.05
+       "oi": 1297275,
+       "oi_change": -3675,
+       "ltp": 1.0
       },
       {
        "strike": 540.0,
-       "oi": 793800,
-       "oi_change": -551250,
-       "ltp": 0.05
+       "oi": 1202950,
+       "oi_change": 220500,
+       "ltp": 7.15
       },
       {
-       "strike": 580.0,
-       "oi": 750925,
-       "oi_change": -35525,
-       "ltp": 0.05
+       "strike": 550.0,
+       "oi": 954275,
+       "oi_change": 126175,
+       "ltp": 5.1
+      },
+      {
+       "strike": 560.0,
+       "oi": 743575,
+       "oi_change": 165375,
+       "ltp": 3.65
       }
      ],
      "top_put_oi": [
       {
        "strike": 500.0,
-       "oi": 619850,
-       "oi_change": -203350,
-       "ltp": 0.05
+       "oi": 1319325,
+       "oi_change": 275625,
+       "ltp": 9.65
       },
       {
-       "strike": 520.0,
-       "oi": 601475,
-       "oi_change": -210700,
-       "ltp": 0.05
+       "strike": 530.0,
+       "oi": 1198050,
+       "oi_change": -19600,
+       "ltp": 23.25
       },
       {
        "strike": 540.0,
-       "oi": 575750,
-       "oi_change": -60025,
-       "ltp": 17.9
+       "oi": 690900,
+       "oi_change": 7350,
+       "ltp": 29.9
       },
       {
-       "strike": 550.0,
-       "oi": 477750,
-       "oi_change": -29400,
-       "ltp": 24.0
+       "strike": 480.0,
+       "oi": 611275,
+       "oi_change": 20825,
+       "ltp": 4.9
       },
       {
-       "strike": 490.0,
-       "oi": 404250,
-       "oi_change": -45325,
-       "ltp": 0.05
+       "strike": 520.0,
+       "oi": 548800,
+       "oi_change": -196000,
+       "ltp": 18.15
       }
      ],
      "top_call_oi_added": [
       {
-       "strike": 610.0,
-       "oi": 186200,
-       "oi_change": 3675,
-       "ltp": 0.05
+       "strike": 540.0,
+       "oi": 1202950,
+       "oi_change": 220500,
+       "ltp": 7.15
       },
       {
-       "strike": 590.0,
-       "oi": 355250,
-       "oi_change": 2450,
-       "ltp": 0.05
+       "strike": 520.0,
+       "oi": 369950,
+       "oi_change": 166600,
+       "ltp": 14.75
       },
       {
-       "strike": 480.0,
-       "oi": 6125,
-       "oi_change": 0,
-       "ltp": 51.15
+       "strike": 560.0,
+       "oi": 743575,
+       "oi_change": 165375,
+       "ltp": 3.65
       }
      ],
      "top_put_oi_added": [
       {
-       "strike": 610.0,
-       "oi": 6125,
-       "oi_change": 1225,
-       "ltp": 85.8
+       "strike": 500.0,
+       "oi": 1319325,
+       "oi_change": 275625,
+       "ltp": 9.65
       },
       {
-       "strike": 590.0,
-       "oi": 31850,
-       "oi_change": 0,
-       "ltp": 65.75
+       "strike": 510.0,
+       "oi": 280525,
+       "oi_change": 46550,
+       "ltp": 13.05
       },
       {
-       "strike": 440.0,
-       "oi": 79625,
-       "oi_change": 0,
-       "ltp": 0.05
+       "strike": 470.0,
+       "oi": 137200,
+       "oi_change": 33075,
+       "ltp": 3.8
       }
      ]
     }
